@@ -1,972 +1,972 @@
 {
-  "updated_at": "2026-12-23 10:55 KST",
-  "date_label": "12.23",
+  "updated_at": "2026-12-26 10:58 KST",
+  "date_label": "12.26",
   "top_n": 500,
   "rankings": [
     {
       "rank": 1,
       "symbol": "AAPL",
       "name": "Apple",
-      "marketcap": "4963321774080",
+      "marketcap": "5023339642880",
       "price": ""
     },
     {
       "rank": 2,
       "symbol": "GOOG",
       "name": "Alphabet (Google)",
-      "marketcap": "3516329623552",
+      "marketcap": "3555424731136",
       "price": ""
     },
     {
       "rank": 3,
       "symbol": "MSFT",
       "name": "Microsoft",
-      "marketcap": "3407954837504",
+      "marketcap": "3465285206016",
       "price": ""
     },
     {
       "rank": 4,
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "marketcap": "3238319882240",
+      "marketcap": "3403919917056",
       "price": ""
     },
     {
       "rank": 5,
       "symbol": "AMZN",
       "name": "Amazon",
-      "marketcap": "2950148390912",
+      "marketcap": "2965070413824",
       "price": ""
     },
     {
       "rank": 6,
       "symbol": "SPCX",
       "name": "SpaceX",
-      "marketcap": "2041913147392",
+      "marketcap": "2107102068736",
       "price": ""
     },
     {
       "rank": 7,
-      "symbol": "META",
-      "name": "Meta Platforms (Facebook)",
-      "marketcap": "1871270772736",
+      "symbol": "ANT",
+      "name": "Anthropic",
+      "marketcap": "2099231326208",
       "price": ""
     },
     {
       "rank": 8,
       "symbol": "AVGO",
       "name": "Broadcom",
-      "marketcap": "1860679761920",
+      "marketcap": "1905840619520",
       "price": ""
     },
     {
       "rank": 9,
-      "symbol": "ANT",
-      "name": "Anthropic",
-      "marketcap": "1842591825920",
+      "symbol": "META",
+      "name": "Meta Platforms (Facebook)",
+      "marketcap": "1883668611072",
       "price": ""
     },
     {
       "rank": 10,
       "symbol": "TSLA",
       "name": "Tesla",
-      "marketcap": "1550113570816",
+      "marketcap": "1555489226752",
       "price": ""
     },
     {
       "rank": 11,
       "symbol": "BRK-B",
       "name": "Berkshire Hathaway",
-      "marketcap": "1241080397824",
+      "marketcap": "1248877477888",
       "price": ""
     },
     {
       "rank": 12,
       "symbol": "LLY",
       "name": "Eli Lilly",
-      "marketcap": "1177315442688",
+      "marketcap": "1202336563200",
       "price": ""
     },
     {
       "rank": 13,
       "symbol": "WMT",
       "name": "Walmart",
-      "marketcap": "973496713216",
+      "marketcap": "987512373248",
       "price": ""
     },
     {
       "rank": 14,
       "symbol": "MU",
       "name": "Micron Technology",
-      "marketcap": "875030904832",
+      "marketcap": "859512700928",
       "price": ""
     },
     {
       "rank": 15,
       "symbol": "V",
       "name": "Visa",
-      "marketcap": "817905336320",
+      "marketcap": "834106097664",
       "price": ""
     },
     {
       "rank": 16,
       "symbol": "JPM",
       "name": "JPMorgan Chase",
-      "marketcap": "816599924736",
+      "marketcap": "827222392832",
       "price": ""
     },
     {
       "rank": 17,
       "symbol": "AMD",
       "name": "AMD",
-      "marketcap": "787215417344",
+      "marketcap": "796252045312",
       "price": ""
     },
     {
       "rank": 18,
       "symbol": "XOM",
       "name": "Exxon Mobil",
-      "marketcap": "647250247680",
+      "marketcap": "653328318464",
       "price": ""
     },
     {
       "rank": 19,
       "symbol": "JNJ",
       "name": "Johnson & Johnson",
-      "marketcap": "612467867648",
+      "marketcap": "620508348416",
       "price": ""
     },
     {
       "rank": 20,
       "symbol": "MA",
       "name": "Mastercard",
-      "marketcap": "583583465472",
+      "marketcap": "597182513152",
       "price": ""
     },
     {
       "rank": 21,
       "symbol": "CSCO",
       "name": "Cisco",
-      "marketcap": "514962554880",
+      "marketcap": "525252362240",
       "price": ""
     },
     {
       "rank": 22,
       "symbol": "ABBV",
       "name": "AbbVie",
-      "marketcap": "509374005248",
+      "marketcap": "517239865344",
       "price": ""
     },
     {
       "rank": 23,
       "symbol": "PLTR",
       "name": "Palantir",
-      "marketcap": "495754117120",
+      "marketcap": "501561032704",
       "price": ""
     },
     {
       "rank": 24,
       "symbol": "COST",
       "name": "Costco",
-      "marketcap": "464941219840",
+      "marketcap": "466765152256",
       "price": ""
     },
     {
       "rank": 25,
-      "symbol": "CVX",
-      "name": "Chevron",
-      "marketcap": "406426615808",
+      "symbol": "PANW",
+      "name": "Palo Alto Networks",
+      "marketcap": "411279949824",
       "price": ""
     },
     {
       "rank": 26,
-      "symbol": "PANW",
-      "name": "Palo Alto Networks",
-      "marketcap": "404654489600",
+      "symbol": "CVX",
+      "name": "Chevron",
+      "marketcap": "409236406272",
       "price": ""
     },
     {
       "rank": 27,
       "symbol": "PG",
       "name": "Procter & Gamble",
-      "marketcap": "403155189760",
+      "marketcap": "409065553920",
       "price": ""
     },
     {
       "rank": 28,
       "symbol": "KO",
       "name": "Coca-Cola",
-      "marketcap": "401281449984",
+      "marketcap": "404679950336",
       "price": ""
     },
     {
       "rank": 29,
       "symbol": "ORCL",
       "name": "Oracle",
-      "marketcap": "370643107840",
+      "marketcap": "376859230208",
       "price": ""
     },
     {
       "rank": 30,
       "symbol": "GE",
       "name": "General Electric",
-      "marketcap": "359513489408",
+      "marketcap": "372130709504",
       "price": ""
     },
     {
       "rank": 31,
       "symbol": "MRK",
       "name": "Merck",
-      "marketcap": "335741812736",
+      "marketcap": "342324019200",
       "price": ""
     },
     {
       "rank": 32,
       "symbol": "HD",
       "name": "Home Depot",
-      "marketcap": "329730293760",
+      "marketcap": "331686084608",
       "price": ""
     },
     {
       "rank": 33,
       "symbol": "BAC",
       "name": "Bank of America",
-      "marketcap": "321066729472",
+      "marketcap": "327414939648",
       "price": ""
     },
     {
       "rank": 34,
       "symbol": "UNH",
       "name": "UnitedHealth",
-      "marketcap": "308330332160",
+      "marketcap": "313921536000",
       "price": ""
     },
     {
       "rank": 35,
       "symbol": "INTC",
       "name": "Intel",
-      "marketcap": "302264025088",
+      "marketcap": "303327051776",
       "price": ""
     },
     {
       "rank": 36,
       "symbol": "ANET",
       "name": "Arista Networks",
-      "marketcap": "285907943424",
+      "marketcap": "296318369792",
       "price": ""
     },
     {
       "rank": 37,
       "symbol": "PM",
       "name": "Philip Morris International",
-      "marketcap": "284392325120",
+      "marketcap": "287369330688",
       "price": ""
     },
     {
       "rank": 38,
       "symbol": "RTX",
       "name": "RTX",
-      "marketcap": "279118282752",
+      "marketcap": "285244751872",
       "price": ""
     },
     {
       "rank": 39,
-      "symbol": "TXN",
-      "name": "Texas Instruments",
-      "marketcap": "266692984832",
+      "symbol": "TMO",
+      "name": "Thermo Fisher Scientific",
+      "marketcap": "269835599872",
       "price": ""
     },
     {
       "rank": 40,
-      "symbol": "TMO",
-      "name": "Thermo Fisher Scientific",
-      "marketcap": "266048913408",
+      "symbol": "CAT",
+      "name": "Caterpillar",
+      "marketcap": "269422313472",
       "price": ""
     },
     {
       "rank": 41,
-      "symbol": "IBM",
-      "name": "IBM",
-      "marketcap": "265352134656",
+      "symbol": "NFLX",
+      "name": "Netflix",
+      "marketcap": "269333905408",
       "price": ""
     },
     {
       "rank": 42,
-      "symbol": "CAT",
-      "name": "Caterpillar",
-      "marketcap": "262805487616",
+      "symbol": "IBM",
+      "name": "IBM",
+      "marketcap": "268915228672",
       "price": ""
     },
     {
       "rank": 43,
-      "symbol": "MS",
-      "name": "Morgan Stanley",
-      "marketcap": "261481594880",
+      "symbol": "TXN",
+      "name": "Texas Instruments",
+      "marketcap": "268365201408",
       "price": ""
     },
     {
       "rank": 44,
       "symbol": "CRWD",
       "name": "CrowdStrike",
-      "marketcap": "261215010816",
+      "marketcap": "267584094208",
       "price": ""
     },
     {
       "rank": 45,
-      "symbol": "NFLX",
-      "name": "Netflix",
-      "marketcap": "259519807488",
+      "symbol": "MS",
+      "name": "Morgan Stanley",
+      "marketcap": "263622983680",
       "price": ""
     },
     {
       "rank": 46,
       "symbol": "AMGN",
       "name": "Amgen",
-      "marketcap": "252584017920",
+      "marketcap": "257711865856",
       "price": ""
     },
     {
       "rank": 47,
-      "symbol": "AMAT",
-      "name": "Applied Materials",
-      "marketcap": "236094980096",
+      "symbol": "WFC",
+      "name": "Wells Fargo",
+      "marketcap": "239667724288",
       "price": ""
     },
     {
       "rank": 48,
-      "symbol": "WFC",
-      "name": "Wells Fargo",
-      "marketcap": "235044896768",
+      "symbol": "GS",
+      "name": "Goldman Sachs",
+      "marketcap": "236282740736",
       "price": ""
     },
     {
       "rank": 49,
-      "symbol": "GS",
-      "name": "Goldman Sachs",
-      "marketcap": "234058891264",
+      "symbol": "AMAT",
+      "name": "Applied Materials",
+      "marketcap": "234186178560",
       "price": ""
     },
     {
       "rank": 50,
       "symbol": "DIS",
       "name": "Walt Disney",
-      "marketcap": "225716109312",
+      "marketcap": "232753217536",
       "price": ""
     },
     {
       "rank": 51,
-      "symbol": "LRCX",
-      "name": "Lam Research",
-      "marketcap": "224950697984",
+      "symbol": "DELL",
+      "name": "Dell",
+      "marketcap": "230526074880",
       "price": ""
     },
     {
       "rank": 52,
-      "symbol": "DELL",
-      "name": "Dell",
-      "marketcap": "217438142464",
+      "symbol": "LRCX",
+      "name": "Lam Research",
+      "marketcap": "223664062464",
       "price": ""
     },
     {
       "rank": 53,
       "symbol": "GEV",
       "name": "GE Vernova",
-      "marketcap": "211529924608",
+      "marketcap": "215378313216",
       "price": ""
     },
     {
       "rank": 54,
       "symbol": "VZ",
       "name": "Verizon",
-      "marketcap": "208929193984",
+      "marketcap": "212576452608",
       "price": ""
     },
     {
       "rank": 55,
       "symbol": "AXP",
       "name": "American Express",
-      "marketcap": "201360064512",
+      "marketcap": "205631471616",
       "price": ""
     },
     {
       "rank": 56,
-      "symbol": "MCD",
-      "name": "McDonald",
-      "marketcap": "200379351040",
+      "symbol": "GILD",
+      "name": "Gilead Sciences",
+      "marketcap": "202584506368",
       "price": ""
     },
     {
       "rank": 57,
-      "symbol": "GILD",
-      "name": "Gilead Sciences",
-      "marketcap": "200327069696",
+      "symbol": "MCD",
+      "name": "McDonald",
+      "marketcap": "202581393408",
       "price": ""
     },
     {
       "rank": 58,
-      "symbol": "APH",
-      "name": "Amphenol",
-      "marketcap": "191367757824",
+      "symbol": "WELL",
+      "name": "Welltower",
+      "marketcap": "195734437888",
       "price": ""
     },
     {
       "rank": 59,
-      "symbol": "WELL",
-      "name": "Welltower",
-      "marketcap": "189748183040",
+      "symbol": "APH",
+      "name": "Amphenol",
+      "marketcap": "193762934784",
       "price": ""
     },
     {
       "rank": 60,
       "symbol": "PEP",
       "name": "Pepsico",
-      "marketcap": "189707206656",
+      "marketcap": "193413840896",
       "price": ""
     },
     {
       "rank": 61,
       "symbol": "ABT",
       "name": "Abbott Laboratories",
-      "marketcap": "183551180800",
+      "marketcap": "187101659136",
       "price": ""
     },
     {
       "rank": 62,
       "symbol": "C",
       "name": "Citigroup",
-      "marketcap": "182784229376",
+      "marketcap": "185747046400",
       "price": ""
     },
     {
       "rank": 63,
-      "symbol": "KLAC",
-      "name": "KLA",
-      "marketcap": "180323483648",
+      "symbol": "TMUS",
+      "name": "T-Mobile US",
+      "marketcap": "183137632256",
       "price": ""
     },
     {
       "rank": 64,
-      "symbol": "TMUS",
-      "name": "T-Mobile US",
-      "marketcap": "179064733696",
+      "symbol": "KLAC",
+      "name": "KLA",
+      "marketcap": "180590608384",
       "price": ""
     },
     {
       "rank": 65,
-      "symbol": "NEE",
-      "name": "Nextera Energy",
-      "marketcap": "174160297984",
+      "symbol": "QCOM",
+      "name": "QUALCOMM",
+      "marketcap": "176400203776",
       "price": ""
     },
     {
       "rank": 66,
-      "symbol": "QCOM",
-      "name": "QUALCOMM",
-      "marketcap": "173115293696",
+      "symbol": "BLK",
+      "name": "BlackRock",
+      "marketcap": "176356179968",
       "price": ""
     },
     {
       "rank": 67,
-      "symbol": "BLK",
-      "name": "BlackRock",
-      "marketcap": "172733399040",
+      "symbol": "NEE",
+      "name": "Nextera Energy",
+      "marketcap": "176068837376",
       "price": ""
     },
     {
       "rank": 68,
       "symbol": "ADI",
       "name": "Analog Devices",
-      "marketcap": "172117573632",
+      "marketcap": "173435289600",
       "price": ""
     },
     {
       "rank": 69,
       "symbol": "DE",
       "name": "Deere &amp; Company (John Deere)",
-      "marketcap": "170065313792",
+      "marketcap": "172888178688",
       "price": ""
     },
     {
       "rank": 70,
       "symbol": "UNP",
       "name": "Union Pacific Corporation",
-      "marketcap": "169230630912",
+      "marketcap": "172392054784",
       "price": ""
     },
     {
       "rank": 71,
       "symbol": "DHR",
       "name": "Danaher",
-      "marketcap": "167039320064",
+      "marketcap": "168488599552",
       "price": ""
     },
     {
       "rank": 72,
       "symbol": "APP",
       "name": "AppLovin",
-      "marketcap": "164865867776",
+      "marketcap": "167533002752",
       "price": ""
     },
     {
       "rank": 73,
       "symbol": "SCHW",
       "name": "Charles Schwab",
-      "marketcap": "163539222528",
+      "marketcap": "164902780928",
       "price": ""
     },
     {
       "rank": 74,
       "symbol": "T",
       "name": "AT&T",
-      "marketcap": "161338540032",
+      "marketcap": "164639424512",
       "price": ""
     },
     {
       "rank": 75,
       "symbol": "COP",
       "name": "ConocoPhillips",
-      "marketcap": "159899009024",
+      "marketcap": "161081344000",
       "price": ""
     },
     {
       "rank": 76,
       "symbol": "TJX",
       "name": "TJX Companies",
-      "marketcap": "150455615488",
+      "marketcap": "152720490496",
       "price": ""
     },
     {
       "rank": 77,
       "symbol": "PFE",
       "name": "Pfizer",
-      "marketcap": "149735161856",
+      "marketcap": "152243093504",
       "price": ""
     },
     {
       "rank": 78,
       "symbol": "ISRG",
       "name": "Intuitive Surgical",
-      "marketcap": "149653028864",
+      "marketcap": "151927013376",
       "price": ""
     },
     {
       "rank": 79,
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "marketcap": "145262116864",
+      "symbol": "FTNT",
+      "name": "Fortinet",
+      "marketcap": "148514226176",
       "price": ""
     },
     {
       "rank": 80,
-      "symbol": "FTNT",
-      "name": "Fortinet",
-      "marketcap": "144539451392",
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "marketcap": "144434774016",
       "price": ""
     },
     {
       "rank": 81,
       "symbol": "LMT",
       "name": "Lockheed Martin",
-      "marketcap": "142007795712",
+      "marketcap": "144329392128",
       "price": ""
     },
     {
       "rank": 82,
       "symbol": "BX",
       "name": "Blackstone Group",
-      "marketcap": "141039517696",
+      "marketcap": "142779973632",
       "price": ""
     },
     {
       "rank": 83,
-      "symbol": "IBKR",
-      "name": "Interactive Brokers",
-      "marketcap": "139714969600",
+      "symbol": "NET",
+      "name": "Cloudflare",
+      "marketcap": "142253064192",
       "price": ""
     },
     {
       "rank": 84,
-      "symbol": "NET",
-      "name": "Cloudflare",
-      "marketcap": "139267653632",
+      "symbol": "IBKR",
+      "name": "Interactive Brokers",
+      "marketcap": "141197328384",
       "price": ""
     },
     {
       "rank": 85,
       "symbol": "SPGI",
       "name": "S&P Global",
-      "marketcap": "135305027584",
+      "marketcap": "136296480768",
       "price": ""
     },
     {
       "rank": 86,
       "symbol": "WDC",
       "name": "Western Digital",
-      "marketcap": "131574628352",
+      "marketcap": "134670278656",
       "price": ""
     },
     {
       "rank": 87,
-      "symbol": "PGR",
-      "name": "Progressive",
-      "marketcap": "131295330304",
+      "symbol": "VRTX",
+      "name": "Vertex Pharmaceuticals",
+      "marketcap": "133211226112",
       "price": ""
     },
     {
       "rank": 88,
-      "symbol": "VRTX",
-      "name": "Vertex Pharmaceuticals",
-      "marketcap": "131190538240",
+      "symbol": "PGR",
+      "name": "Progressive",
+      "marketcap": "133044551680",
       "price": ""
     },
     {
       "rank": 89,
-      "symbol": "BA",
-      "name": "Boeing",
-      "marketcap": "127600287744",
+      "symbol": "PLD",
+      "name": "Prologis",
+      "marketcap": "129350926336",
       "price": ""
     },
     {
       "rank": 90,
       "symbol": "MO",
       "name": "Altria Group",
-      "marketcap": "127086583808",
+      "marketcap": "128783286272",
       "price": ""
     },
     {
       "rank": 91,
-      "symbol": "PLD",
-      "name": "Prologis",
-      "marketcap": "126210490368",
+      "symbol": "BA",
+      "name": "Boeing",
+      "marketcap": "128551223296",
       "price": ""
     },
     {
       "rank": 92,
       "symbol": "MCK",
       "name": "McKesson",
-      "marketcap": "124717441024",
+      "marketcap": "126177968128",
       "price": ""
     },
     {
       "rank": 93,
       "symbol": "UBER",
       "name": "Uber",
-      "marketcap": "124392431616",
+      "marketcap": "125923852288",
       "price": ""
     },
     {
       "rank": 94,
       "symbol": "ADP",
       "name": "Automatic Data Processing",
-      "marketcap": "123307048960",
+      "marketcap": "125371645952",
       "price": ""
     },
     {
       "rank": 95,
       "symbol": "CRM",
       "name": "Salesforce",
-      "marketcap": "123133239296",
+      "marketcap": "124709314560",
       "price": ""
     },
     {
       "rank": 96,
-      "symbol": "SCCO",
-      "name": "Southern Copper",
-      "marketcap": "121551626240",
+      "symbol": "LOW",
+      "name": "Lowe's Companies",
+      "marketcap": "123093917696",
       "price": ""
     },
     {
       "rank": 97,
-      "symbol": "LOW",
-      "name": "Lowe's Companies",
-      "marketcap": "121545424896",
+      "symbol": "SCCO",
+      "name": "Southern Copper",
+      "marketcap": "121756426240",
       "price": ""
     },
     {
       "rank": 98,
       "symbol": "SBUX",
       "name": "Starbucks",
-      "marketcap": "119391272960",
+      "marketcap": "121603063808",
       "price": ""
     },
     {
       "rank": 99,
       "symbol": "PH",
       "name": "Parker-Hannifin",
-      "marketcap": "118790742016",
+      "marketcap": "120510701568",
       "price": ""
     },
     {
       "rank": 100,
       "symbol": "BMY",
       "name": "Bristol-Myers Squibb",
-      "marketcap": "114591457280",
+      "marketcap": "115552174080",
       "price": ""
     },
     {
       "rank": 101,
-      "symbol": "BKNG",
-      "name": "Booking Holdings (Booking.com)",
-      "marketcap": "113659863040",
+      "symbol": "CME",
+      "name": "CME Group",
+      "marketcap": "115240394752",
       "price": ""
     },
     {
       "rank": 102,
-      "symbol": "CME",
-      "name": "CME Group",
-      "marketcap": "113554522112",
+      "symbol": "SYK",
+      "name": "Stryker Corporation",
+      "marketcap": "113819000832",
       "price": ""
     },
     {
       "rank": 103,
-      "symbol": "SYK",
-      "name": "Stryker Corporation",
-      "marketcap": "111157960704",
+      "symbol": "BKNG",
+      "name": "Booking Holdings (Booking.com)",
+      "marketcap": "113786290176",
       "price": ""
     },
     {
       "rank": 104,
       "symbol": "NEM",
       "name": "Newmont",
-      "marketcap": "110684471296",
+      "marketcap": "112949911552",
       "price": ""
     },
     {
       "rank": 105,
       "symbol": "ABNB",
       "name": "Airbnb",
-      "marketcap": "110164582400",
+      "marketcap": "110170546176",
       "price": ""
     },
     {
       "rank": 106,
       "symbol": "SO",
       "name": "Southern Company",
-      "marketcap": "108055060480",
+      "marketcap": "109882949632",
       "price": ""
     },
     {
       "rank": 107,
       "symbol": "REGN",
       "name": "Regeneron Pharmaceuticals",
-      "marketcap": "106777837568",
+      "marketcap": "108569559040",
       "price": ""
     },
     {
       "rank": 108,
       "symbol": "HCA",
       "name": "HCA Healthcare",
-      "marketcap": "105666183168",
+      "marketcap": "107677810688",
       "price": ""
     },
     {
       "rank": 109,
       "symbol": "SNOW",
       "name": "Snowflake",
-      "marketcap": "104932958208",
+      "marketcap": "106307895296",
       "price": ""
     },
     {
       "rank": 110,
       "symbol": "EQIX",
       "name": "Equinix",
-      "marketcap": "104375271424",
+      "marketcap": "106210500608",
       "price": ""
     },
     {
       "rank": 111,
       "symbol": "MAR",
       "name": "Marriott International",
-      "marketcap": "103109918720",
+      "marketcap": "103890149376",
       "price": ""
     },
     {
       "rank": 112,
-      "symbol": "GD",
-      "name": "General Dynamics",
-      "marketcap": "102228328448",
+      "symbol": "COF",
+      "name": "Capital One",
+      "marketcap": "103391526912",
       "price": ""
     },
     {
       "rank": 113,
-      "symbol": "COF",
-      "name": "Capital One",
-      "marketcap": "102188457984",
+      "symbol": "GD",
+      "name": "General Dynamics",
+      "marketcap": "103041703936",
       "price": ""
     },
     {
       "rank": 114,
-      "symbol": "VLO",
-      "name": "Valero Energy",
-      "marketcap": "101985239040",
+      "symbol": "CVS",
+      "name": "CVS Health",
+      "marketcap": "102908108800",
       "price": ""
     },
     {
       "rank": 115,
-      "symbol": "CVS",
-      "name": "CVS Health",
-      "marketcap": "101295964160",
+      "symbol": "VLO",
+      "name": "Valero Energy",
+      "marketcap": "101937831936",
       "price": ""
     },
     {
       "rank": 116,
-      "symbol": "MRNA",
-      "name": "Moderna",
-      "marketcap": "100876050432",
+      "symbol": "MRSH",
+      "name": "Marsh & McLennan Companies",
+      "marketcap": "101897961472",
       "price": ""
     },
     {
       "rank": 117,
-      "symbol": "MPC",
-      "name": "Marathon Petroleum",
-      "marketcap": "99992936448",
+      "symbol": "ICE",
+      "name": "Intercontinental Exchange",
+      "marketcap": "101645172736",
       "price": ""
     },
     {
       "rank": 118,
-      "symbol": "ICE",
-      "name": "Intercontinental Exchange",
-      "marketcap": "99951837184",
+      "symbol": "MRNA",
+      "name": "Moderna",
+      "marketcap": "101503213568",
       "price": ""
     },
     {
       "rank": 119,
-      "symbol": "MRSH",
-      "name": "Marsh & McLennan Companies",
-      "marketcap": "99425288192",
+      "symbol": "DUK",
+      "name": "Duke Energy",
+      "marketcap": "100691525632",
       "price": ""
     },
     {
       "rank": 120,
       "symbol": "PWR",
       "name": "Quanta Services",
-      "marketcap": "99032555520",
+      "marketcap": "100629733376",
       "price": ""
     },
     {
       "rank": 121,
-      "symbol": "DUK",
-      "name": "Duke Energy",
-      "marketcap": "98929385472",
+      "symbol": "MPC",
+      "name": "Marathon Petroleum",
+      "marketcap": "99693436928",
       "price": ""
     },
     {
       "rank": 122,
-      "symbol": "CEG",
-      "name": "Constellation Energy",
-      "marketcap": "98383577088",
+      "symbol": "SNDK",
+      "name": "Sandisk",
+      "marketcap": "99557015552",
       "price": ""
     },
     {
       "rank": 123,
-      "symbol": "SNDK",
-      "name": "Sandisk",
-      "marketcap": "98282102784",
+      "symbol": "HWM",
+      "name": "Howmet Aerospace",
+      "marketcap": "99351494656",
       "price": ""
     },
     {
       "rank": 124,
-      "symbol": "PSX",
-      "name": "Phillips 66",
-      "marketcap": "98029084672",
+      "symbol": "CEG",
+      "name": "Constellation Energy",
+      "marketcap": "98680684544",
       "price": ""
     },
     {
       "rank": 125,
-      "symbol": "HWM",
-      "name": "Howmet Aerospace",
-      "marketcap": "96985415680",
+      "symbol": "PSX",
+      "name": "Phillips 66",
+      "marketcap": "98614190080",
       "price": ""
     },
     {
       "rank": 126,
       "symbol": "UPS",
       "name": "United Parcel Service",
-      "marketcap": "96377823232",
+      "marketcap": "98029666304",
       "price": ""
     },
     {
       "rank": 127,
       "symbol": "CMCSA",
       "name": "Comcast",
-      "marketcap": "95628599296",
+      "marketcap": "97155530752",
       "price": ""
     },
     {
       "rank": 128,
       "symbol": "MMM",
       "name": "3M",
-      "marketcap": "95517466624",
+      "marketcap": "96623263744",
       "price": ""
     },
     {
       "rank": 129,
-      "symbol": "BNY",
-      "name": "BNY Mellon (Bank of New York Mellon)",
-      "marketcap": "94629715968",
+      "symbol": "WM",
+      "name": "Waste Management",
+      "marketcap": "96036782080",
       "price": ""
     },
     {
       "rank": 130,
-      "symbol": "WM",
-      "name": "Waste Management",
-      "marketcap": "94537703424",
+      "symbol": "BNY",
+      "name": "BNY Mellon (Bank of New York Mellon)",
+      "marketcap": "95578497024",
       "price": ""
     },
     {
       "rank": 131,
-      "symbol": "MSI",
-      "name": "Motorola Solutions",
-      "marketcap": "93636870144",
+      "symbol": "AMT",
+      "name": "American Tower",
+      "marketcap": "94742249472",
       "price": ""
     },
     {
       "rank": 132,
-      "symbol": "AMT",
-      "name": "American Tower",
-      "marketcap": "93058793472",
+      "symbol": "MSI",
+      "name": "Motorola Solutions",
+      "marketcap": "94025408512",
       "price": ""
     },
     {
       "rank": 133,
-      "symbol": "GLW",
-      "name": "Corning",
-      "marketcap": "92161302528",
+      "symbol": "WMB",
+      "name": "Williams Companies",
+      "marketcap": "93527646208",
       "price": ""
     },
     {
       "rank": 134,
-      "symbol": "WMB",
-      "name": "Williams Companies",
-      "marketcap": "91977400320",
+      "symbol": "GLW",
+      "name": "Corning",
+      "marketcap": "92264669184",
       "price": ""
     },
     {
       "rank": 135,
-      "symbol": "CVNA",
-      "name": "Carvana",
-      "marketcap": "89386205184",
+      "symbol": "CSX",
+      "name": "CSX Corporation",
+      "marketcap": "91266646016",
       "price": ""
     },
     {
       "rank": 136,
-      "symbol": "CSX",
-      "name": "CSX Corporation",
-      "marketcap": "89331081216",
+      "symbol": "CTAS",
+      "name": "Cintas",
+      "marketcap": "90691903488",
       "price": ""
     },
     {
       "rank": 137,
-      "symbol": "CTAS",
-      "name": "Cintas",
-      "marketcap": "89095102464",
+      "symbol": "EMR",
+      "name": "Emerson",
+      "marketcap": "90256179200",
       "price": ""
     },
     {
       "rank": 138,
-      "symbol": "EMR",
-      "name": "Emerson",
-      "marketcap": "88883585024",
+      "symbol": "CVNA",
+      "name": "Carvana",
+      "marketcap": "88978006016",
       "price": ""
     },
     {
@@ -980,2601 +980,2537 @@
       "rank": 140,
       "symbol": "KKR",
       "name": "KKR & Co.",
-      "marketcap": "85015543808",
+      "marketcap": "86466134016",
       "price": ""
     },
     {
       "rank": 141,
       "symbol": "ECL",
       "name": "Ecolab",
-      "marketcap": "84917223424",
+      "marketcap": "86053126144",
       "price": ""
     },
     {
       "rank": 142,
       "symbol": "SPG",
       "name": "Simon Property Group",
-      "marketcap": "83879387136",
+      "marketcap": "84647813120",
       "price": ""
     },
     {
       "rank": 143,
-      "symbol": "MCO",
-      "name": "Moody's",
-      "marketcap": "83072196608",
+      "symbol": "SHW",
+      "name": "Sherwin-Williams",
+      "marketcap": "83789987840",
       "price": ""
     },
     {
       "rank": 144,
-      "symbol": "RCL",
-      "name": "Royal Caribbean Group",
-      "marketcap": "82597699584",
+      "symbol": "ELV",
+      "name": "Elevance Health",
+      "marketcap": "83728138240",
       "price": ""
     },
     {
       "rank": 145,
-      "symbol": "SHW",
-      "name": "Sherwin-Williams",
-      "marketcap": "82410520576",
+      "symbol": "MCO",
+      "name": "Moody's",
+      "marketcap": "83711893504",
       "price": ""
     },
     {
       "rank": 146,
-      "symbol": "ELV",
-      "name": "Elevance Health",
-      "marketcap": "82306490368",
+      "symbol": "USB",
+      "name": "U.S. Bancorp",
+      "marketcap": "83457662976",
       "price": ""
     },
     {
       "rank": 147,
-      "symbol": "USB",
-      "name": "U.S. Bancorp",
-      "marketcap": "82148769792",
+      "symbol": "NOW",
+      "name": "ServiceNow",
+      "marketcap": "83303219200",
       "price": ""
     },
     {
       "rank": 148,
-      "symbol": "NOC",
-      "name": "Northrop Grumman",
-      "marketcap": "82028044288",
+      "symbol": "RCL",
+      "name": "Royal Caribbean Group",
+      "marketcap": "82766200832",
       "price": ""
     },
     {
       "rank": 149,
-      "symbol": "NOW",
-      "name": "ServiceNow",
-      "marketcap": "81891655680",
+      "symbol": "NOC",
+      "name": "Northrop Grumman",
+      "marketcap": "82715631616",
       "price": ""
     },
     {
       "rank": 150,
       "symbol": "EPD",
       "name": "Enterprise Products",
-      "marketcap": "80484491264",
+      "marketcap": "82317606912",
       "price": ""
     },
     {
       "rank": 151,
-      "symbol": "SNPS",
-      "name": "Synopsys",
-      "marketcap": "80320888832",
+      "symbol": "ADBE",
+      "name": "Adobe",
+      "marketcap": "81459560448",
       "price": ""
     },
     {
       "rank": 152,
-      "symbol": "ADBE",
-      "name": "Adobe",
-      "marketcap": "80132390912",
+      "symbol": "SNPS",
+      "name": "Synopsys",
+      "marketcap": "81011638272",
       "price": ""
     },
     {
       "rank": 153,
-      "symbol": "PNC",
-      "name": "PNC Financial Services",
-      "marketcap": "79387344896",
+      "symbol": "MDLZ",
+      "name": "Mondelez International",
+      "marketcap": "80874414080",
       "price": ""
     },
     {
       "rank": 154,
-      "symbol": "MDLZ",
-      "name": "Mondelez International",
-      "marketcap": "79317426176",
+      "symbol": "PNC",
+      "name": "PNC Financial Services",
+      "marketcap": "80545939456",
       "price": ""
     },
     {
       "rank": 155,
-      "symbol": "TRV",
-      "name": "The Travelers Companies",
-      "marketcap": "78646108160",
+      "symbol": "ITW",
+      "name": "Illinois Tool Works",
+      "marketcap": "79891456000",
       "price": ""
     },
     {
       "rank": 156,
-      "symbol": "ITW",
-      "name": "Illinois Tool Works",
-      "marketcap": "78376673280",
+      "symbol": "HLT",
+      "name": "Hilton Worldwide",
+      "marketcap": "79496355840",
       "price": ""
     },
     {
       "rank": 157,
-      "symbol": "HLT",
-      "name": "Hilton Worldwide",
-      "marketcap": "78132404224",
+      "symbol": "TRV",
+      "name": "The Travelers Companies",
+      "marketcap": "79105196032",
       "price": ""
     },
     {
       "rank": 158,
-      "symbol": "DASH",
-      "name": "DoorDash",
-      "marketcap": "76247982080",
+      "symbol": "GM",
+      "name": "General Motors",
+      "marketcap": "77328179200",
       "price": ""
     },
     {
       "rank": 159,
-      "symbol": "CDNS",
-      "name": "Cadence Design Systems",
-      "marketcap": "76197789696",
+      "symbol": "DASH",
+      "name": "DoorDash",
+      "marketcap": "77316120576",
       "price": ""
     },
     {
       "rank": 160,
-      "symbol": "EOG",
-      "name": "EOG Resources",
-      "marketcap": "75895726080",
+      "symbol": "CDNS",
+      "name": "Cadence Design Systems",
+      "marketcap": "76721856512",
       "price": ""
     },
     {
       "rank": 161,
-      "symbol": "CL",
-      "name": "Colgate-Palmolive",
-      "marketcap": "75604893696",
+      "symbol": "EOG",
+      "name": "EOG Resources",
+      "marketcap": "76590489600",
       "price": ""
     },
     {
       "rank": 162,
-      "symbol": "GM",
-      "name": "General Motors",
-      "marketcap": "75328970752",
+      "symbol": "CL",
+      "name": "Colgate-Palmolive",
+      "marketcap": "76558794752",
       "price": ""
     },
     {
       "rank": 163,
-      "symbol": "RSG",
-      "name": "Republic Services",
-      "marketcap": "74618437632",
+      "symbol": "KMI",
+      "name": "Kinder Morgan",
+      "marketcap": "75875983360",
       "price": ""
     },
     {
       "rank": 164,
-      "symbol": "KMI",
-      "name": "Kinder Morgan",
-      "marketcap": "74093805568",
+      "symbol": "RSG",
+      "name": "Republic Services",
+      "marketcap": "75684675584",
       "price": ""
     },
     {
       "rank": 165,
       "symbol": "INTU",
       "name": "Intuit",
-      "marketcap": "73249751040",
+      "marketcap": "74933321728",
       "price": ""
     },
     {
       "rank": 166,
-      "symbol": "FCX",
-      "name": "Freeport-McMoRan",
-      "marketcap": "72894750720",
+      "symbol": "NSC",
+      "name": "Norfolk Southern",
+      "marketcap": "74673823744",
       "price": ""
     },
     {
       "rank": 167,
-      "symbol": "NSC",
-      "name": "Norfolk Southern",
-      "marketcap": "72829714432",
+      "symbol": "HON",
+      "name": "Honeywell",
+      "marketcap": "74414227456",
       "price": ""
     },
     {
       "rank": 168,
-      "symbol": "TGT",
-      "name": "Target",
-      "marketcap": "72728494080",
+      "symbol": "AJG",
+      "name": "Arthur J. Gallagher & Co.",
+      "marketcap": "73506496512",
       "price": ""
     },
     {
       "rank": 169,
-      "symbol": "HON",
-      "name": "Honeywell",
-      "marketcap": "72710012928",
+      "symbol": "FCX",
+      "name": "Freeport-McMoRan",
+      "marketcap": "73440026624",
       "price": ""
     },
     {
       "rank": 170,
-      "symbol": "AJG",
-      "name": "Arthur J. Gallagher & Co.",
-      "marketcap": "71980818432",
+      "symbol": "FDX",
+      "name": "FedEx",
+      "marketcap": "72953102336",
       "price": ""
     },
     {
       "rank": 171,
-      "symbol": "FDX",
-      "name": "FedEx",
-      "marketcap": "71571324928",
+      "symbol": "ORLY",
+      "name": "O'Reilly Automotive",
+      "marketcap": "71919706112",
       "price": ""
     },
     {
       "rank": 172,
-      "symbol": "DDOG",
-      "name": "Datadog",
-      "marketcap": "70926811136",
+      "symbol": "TGT",
+      "name": "Target",
+      "marketcap": "71510622208",
       "price": ""
     },
     {
       "rank": 173,
-      "symbol": "ORLY",
-      "name": "O'Reilly Automotive",
-      "marketcap": "70684549120",
+      "symbol": "VRT",
+      "name": "Vertiv Holdings",
+      "marketcap": "71447961600",
       "price": ""
     },
     {
       "rank": 174,
-      "symbol": "VRT",
-      "name": "Vertiv Holdings",
-      "marketcap": "69969330176",
+      "symbol": "DDOG",
+      "name": "Datadog",
+      "marketcap": "71064010752",
       "price": ""
     },
     {
       "rank": 175,
       "symbol": "TDG",
       "name": "TransDigm Group",
-      "marketcap": "69645172736",
+      "marketcap": "70873440256",
       "price": ""
     },
     {
       "rank": 176,
-      "symbol": "MPWR",
-      "name": "Monolithic Power Systems",
-      "marketcap": "69165703168",
+      "symbol": "URI",
+      "name": "United Rentals",
+      "marketcap": "70542188544",
       "price": ""
     },
     {
       "rank": 177,
-      "symbol": "CI",
-      "name": "The Cigna Group",
-      "marketcap": "68929634304",
+      "symbol": "MPWR",
+      "name": "Monolithic Power Systems",
+      "marketcap": "69995249664",
       "price": ""
     },
     {
       "rank": 178,
-      "symbol": "COR",
-      "name": "Cencora",
-      "marketcap": "68433911808",
+      "symbol": "CI",
+      "name": "The Cigna Group",
+      "marketcap": "69751758848",
       "price": ""
     },
     {
       "rank": 179,
-      "symbol": "URI",
-      "name": "United Rentals",
-      "marketcap": "68372631552",
+      "symbol": "SLB",
+      "name": "SLB (Schlumberger)",
+      "marketcap": "69417672704",
       "price": ""
     },
     {
       "rank": 180,
-      "symbol": "SLB",
-      "name": "SLB (Schlumberger)",
-      "marketcap": "68295888896",
+      "symbol": "COR",
+      "name": "Cencora",
+      "marketcap": "69161164800",
       "price": ""
     },
     {
       "rank": 181,
-      "symbol": "APO",
-      "name": "Apollo Global Management",
-      "marketcap": "68006023168",
+      "symbol": "HOOD",
+      "name": "Robinhood",
+      "marketcap": "69013651456",
       "price": ""
     },
     {
       "rank": 182,
       "symbol": "AEP",
       "name": "American Electric Power",
-      "marketcap": "67962331136",
+      "marketcap": "69007826944",
       "price": ""
     },
     {
       "rank": 183,
-      "symbol": "HOOD",
-      "name": "Robinhood",
-      "marketcap": "67815993344",
+      "symbol": "APO",
+      "name": "Apollo Global Management",
+      "marketcap": "68909383680",
       "price": ""
     },
     {
       "rank": 184,
-      "symbol": "TRGP",
-      "name": "Targa Resources",
-      "marketcap": "66979381248",
+      "symbol": "BSX",
+      "name": "Boston Scientific",
+      "marketcap": "68197715968",
       "price": ""
     },
     {
       "rank": 185,
-      "symbol": "BSX",
-      "name": "Boston Scientific",
-      "marketcap": "66458349568",
+      "symbol": "TRGP",
+      "name": "Targa Resources",
+      "marketcap": "67882274816",
       "price": ""
     },
     {
       "rank": 186,
       "symbol": "ET",
       "name": "Energy Transfer LP",
-      "marketcap": "66095210496",
+      "marketcap": "67610677248",
       "price": ""
     },
     {
       "rank": 187,
-      "symbol": "GWW",
-      "name": "W. W. Grainger",
-      "marketcap": "66071613440",
+      "symbol": "DLR",
+      "name": "Digital Realty",
+      "marketcap": "67238653952",
       "price": ""
     },
     {
       "rank": 188,
-      "symbol": "DLR",
-      "name": "Digital Realty",
-      "marketcap": "65875787776",
+      "symbol": "GWW",
+      "name": "W. W. Grainger",
+      "marketcap": "67092164608",
       "price": ""
     },
     {
       "rank": 189,
-      "symbol": "APD",
-      "name": "Air Products and Chemicals",
-      "marketcap": "65334022144",
+      "symbol": "HPE",
+      "name": "Hewlett Packard Enterprise",
+      "marketcap": "66887331840",
       "price": ""
     },
     {
       "rank": 190,
-      "symbol": "ALL",
-      "name": "Allstate",
-      "marketcap": "64195821568",
+      "symbol": "APD",
+      "name": "Air Products and Chemicals",
+      "marketcap": "65953112064",
       "price": ""
     },
     {
       "rank": 191,
-      "symbol": "HPE",
-      "name": "Hewlett Packard Enterprise",
-      "marketcap": "63747883008",
+      "symbol": "ALL",
+      "name": "Allstate",
+      "marketcap": "65393479680",
       "price": ""
     },
     {
       "rank": 192,
       "symbol": "CAH",
       "name": "Cardinal Health",
-      "marketcap": "63655034880",
+      "marketcap": "64452456448",
       "price": ""
     },
     {
       "rank": 193,
       "symbol": "LNG",
       "name": "Cheniere Energy",
-      "marketcap": "63597268992",
+      "marketcap": "64242552832",
       "price": ""
     },
     {
       "rank": 194,
       "symbol": "NDAQ",
       "name": "Nasdaq",
-      "marketcap": "63143661568",
+      "marketcap": "63881760768",
       "price": ""
     },
     {
       "rank": 195,
       "symbol": "KMB",
       "name": "Kimberly-Clark",
-      "marketcap": "62103941120",
+      "marketcap": "63423344640",
       "price": ""
     },
     {
       "rank": 196,
-      "symbol": "ROST",
-      "name": "Ross Stores",
-      "marketcap": "61884579840",
+      "symbol": "BE",
+      "name": "Bloom Energy",
+      "marketcap": "62803394560",
       "price": ""
     },
     {
       "rank": 197,
-      "symbol": "BE",
-      "name": "Bloom Energy",
-      "marketcap": "61203894272",
+      "symbol": "CMI",
+      "name": "Cummins",
+      "marketcap": "62543237120",
       "price": ""
     },
     {
       "rank": 198,
-      "symbol": "CMI",
-      "name": "Cummins",
-      "marketcap": "60864987136",
+      "symbol": "NUE",
+      "name": "Nucor",
+      "marketcap": "62030606336",
       "price": ""
     },
     {
       "rank": 199,
-      "symbol": "EW",
-      "name": "Edwards Lifesciences",
-      "marketcap": "60829249536",
+      "symbol": "ROST",
+      "name": "Ross Stores",
+      "marketcap": "61617426432",
       "price": ""
     },
     {
       "rank": 200,
-      "symbol": "NUE",
-      "name": "Nucor",
-      "marketcap": "60606705664",
+      "symbol": "PSA",
+      "name": "Public Storage",
+      "marketcap": "61131440128",
       "price": ""
     },
     {
       "rank": 201,
-      "symbol": "PSA",
-      "name": "Public Storage",
-      "marketcap": "60393410560",
+      "symbol": "EW",
+      "name": "Edwards Lifesciences",
+      "marketcap": "61019000832",
       "price": ""
     },
     {
       "rank": 202,
-      "symbol": "MPLX",
-      "name": "MPLX",
-      "marketcap": "59201298432",
+      "symbol": "FAST",
+      "name": "Fastenal",
+      "marketcap": "60153016320",
       "price": ""
     },
     {
       "rank": 203,
-      "symbol": "FAST",
-      "name": "Fastenal",
-      "marketcap": "58764783616",
+      "symbol": "MPLX",
+      "name": "MPLX",
+      "marketcap": "60113022976",
       "price": ""
     },
     {
       "rank": 204,
       "symbol": "OKE",
       "name": "Oneok",
-      "marketcap": "58241007616",
+      "marketcap": "59829747712",
       "price": ""
     },
     {
       "rank": 205,
       "symbol": "D",
       "name": "Dominion Energy",
-      "marketcap": "58209681408",
+      "marketcap": "58913337344",
       "price": ""
     },
     {
       "rank": 206,
-      "symbol": "LITE",
-      "name": "Lumentum",
-      "marketcap": "57391759360",
+      "symbol": "MET",
+      "name": "MetLife",
+      "marketcap": "57929793536",
       "price": ""
     },
     {
       "rank": 207,
-      "symbol": "IDXX",
-      "name": "IDEXX Laboratories",
-      "marketcap": "57116102656",
+      "symbol": "BDX",
+      "name": "Becton Dickinson",
+      "marketcap": "57691910144",
       "price": ""
     },
     {
       "rank": 208,
-      "symbol": "AFL",
-      "name": "Aflac",
-      "marketcap": "56914436096",
+      "symbol": "IDXX",
+      "name": "IDEXX Laboratories",
+      "marketcap": "57682575360",
       "price": ""
     },
     {
       "rank": 209,
-      "symbol": "MET",
-      "name": "MetLife",
-      "marketcap": "56792313856",
+      "symbol": "AFL",
+      "name": "Aflac",
+      "marketcap": "57522802688",
       "price": ""
     },
     {
       "rank": 210,
-      "symbol": "BDX",
-      "name": "Becton Dickinson",
-      "marketcap": "56635359232",
+      "symbol": "LITE",
+      "name": "Lumentum",
+      "marketcap": "57342791680",
       "price": ""
     },
     {
       "rank": 211,
       "symbol": "O",
       "name": "Realty Income",
-      "marketcap": "56171683840",
+      "marketcap": "57153974272",
       "price": ""
     },
     {
       "rank": 212,
       "symbol": "PCAR",
       "name": "Paccar",
-      "marketcap": "55351504896",
+      "marketcap": "56615120896",
       "price": ""
     },
     {
       "rank": 213,
-      "symbol": "AME",
-      "name": "Ametek",
-      "marketcap": "54424039424",
+      "symbol": "RBLX",
+      "name": "Roblox",
+      "marketcap": "55546511360",
       "price": ""
     },
     {
       "rank": 214,
       "symbol": "DAL",
       "name": "Delta Air Lines",
-      "marketcap": "54139609088",
+      "marketcap": "55429120000",
       "price": ""
     },
     {
       "rank": 215,
-      "symbol": "MDLN",
-      "name": "Medline",
-      "marketcap": "54139543552",
+      "symbol": "AME",
+      "name": "Ametek",
+      "marketcap": "55368830976",
       "price": ""
     },
     {
       "rank": 216,
-      "symbol": "RBLX",
-      "name": "Roblox",
-      "marketcap": "53986258944",
+      "symbol": "HONA",
+      "name": "Honeywell Aerospace",
+      "marketcap": "55163539456",
       "price": ""
     },
     {
       "rank": 217,
-      "symbol": "HONA",
-      "name": "Honeywell Aerospace",
-      "marketcap": "53803474944",
+      "symbol": "MDLN",
+      "name": "Medline",
+      "marketcap": "55134846976",
       "price": ""
     },
     {
       "rank": 218,
-      "symbol": "KEYS",
-      "name": "Keysight",
-      "marketcap": "53677158400",
+      "symbol": "VMRK",
+      "name": "Vivmark Residential",
+      "marketcap": "53244153856",
       "price": ""
     },
     {
       "rank": 219,
       "symbol": "OXY",
       "name": "Occidental Petroleum",
-      "marketcap": "52364484608",
+      "marketcap": "52534468608",
       "price": ""
     },
     {
       "rank": 220,
-      "symbol": "A",
-      "name": "Agilent Technologies",
-      "marketcap": "51939209216",
+      "symbol": "KEYS",
+      "name": "Keysight",
+      "marketcap": "52407975936",
       "price": ""
     },
     {
       "rank": 221,
-      "symbol": "CTVA",
-      "name": "Corteva",
-      "marketcap": "51807772672",
+      "symbol": "HUM",
+      "name": "Humana",
+      "marketcap": "52258123776",
       "price": ""
     },
     {
       "rank": 222,
-      "symbol": "VMRK",
-      "name": "Vivmark Residential",
-      "marketcap": "51686809600",
+      "symbol": "A",
+      "name": "Agilent Technologies",
+      "marketcap": "52240789504",
       "price": ""
     },
     {
       "rank": 223,
       "symbol": "SRE",
       "name": "Sempra",
-      "marketcap": "51498840064",
+      "marketcap": "51897847808",
       "price": ""
     },
     {
       "rank": 224,
-      "symbol": "ONC",
-      "name": "BeOne Medicines",
-      "marketcap": "51318349824",
+      "symbol": "CTVA",
+      "name": "Corteva",
+      "marketcap": "51807772672",
       "price": ""
     },
     {
       "rank": 225,
-      "symbol": "LHX",
-      "name": "L3Harris Technologies",
-      "marketcap": "51167961088",
+      "symbol": "ONC",
+      "name": "BeOne Medicines",
+      "marketcap": "51690729472",
       "price": ""
     },
     {
       "rank": 226,
-      "symbol": "HUM",
-      "name": "Humana",
-      "marketcap": "50791661568",
+      "symbol": "FANG",
+      "name": "Diamondback Energy",
+      "marketcap": "51562635264",
       "price": ""
     },
     {
       "rank": 227,
       "symbol": "XEL",
       "name": "Xcel Energy",
-      "marketcap": "50663149568",
+      "marketcap": "51491168256",
       "price": ""
     },
     {
       "rank": 228,
       "symbol": "TFC",
       "name": "Truist Financial Corporation",
-      "marketcap": "50564227072",
+      "marketcap": "51355230208",
       "price": ""
     },
     {
       "rank": 229,
-      "symbol": "UI",
-      "name": "Ubiquiti",
-      "marketcap": "50525769728",
+      "symbol": "LHX",
+      "name": "L3Harris Technologies",
+      "marketcap": "51158650880",
       "price": ""
     },
     {
       "rank": 230,
-      "symbol": "VST",
-      "name": "Vistra",
-      "marketcap": "50305081344",
+      "symbol": "ETR",
+      "name": "Entergy",
+      "marketcap": "50998493184",
       "price": ""
     },
     {
       "rank": 231,
-      "symbol": "F",
-      "name": "Ford",
-      "marketcap": "49995083776",
+      "symbol": "UI",
+      "name": "Ubiquiti",
+      "marketcap": "50932797440",
       "price": ""
     },
     {
       "rank": 232,
-      "symbol": "ETR",
-      "name": "Entergy",
-      "marketcap": "49870819328",
+      "symbol": "F",
+      "name": "Ford",
+      "marketcap": "50913521664",
       "price": ""
     },
     {
       "rank": 233,
       "symbol": "COHR",
       "name": "Coherent Corp.",
-      "marketcap": "48969834496",
+      "marketcap": "50697162752",
       "price": ""
     },
     {
       "rank": 234,
-      "symbol": "DVN",
-      "name": "Devon Energy",
-      "marketcap": "48711393280",
+      "symbol": "VST",
+      "name": "Vistra",
+      "marketcap": "50481569792",
       "price": ""
     },
     {
       "rank": 235,
-      "symbol": "NKE",
-      "name": "Nike",
-      "marketcap": "48450772992",
+      "symbol": "DVN",
+      "name": "Devon Energy",
+      "marketcap": "49680146432",
       "price": ""
     },
     {
       "rank": 236,
-      "symbol": "HEI",
-      "name": "HEICO",
-      "marketcap": "48377651200",
+      "symbol": "NKE",
+      "name": "Nike",
+      "marketcap": "49445933056",
       "price": ""
     },
     {
       "rank": 237,
-      "symbol": "FANG",
-      "name": "Diamondback Energy",
-      "marketcap": "48309997568",
+      "symbol": "VTR",
+      "name": "Ventas",
+      "marketcap": "49249005568",
       "price": ""
     },
     {
       "rank": 238,
-      "symbol": "VTR",
-      "name": "Ventas",
-      "marketcap": "47953399808",
+      "symbol": "WAB",
+      "name": "Wabtec",
+      "marketcap": "48801964032",
       "price": ""
     },
     {
       "rank": 239,
-      "symbol": "WAB",
-      "name": "Wabtec",
-      "marketcap": "47838781440",
+      "symbol": "HEI",
+      "name": "HEICO",
+      "marketcap": "48675459072",
       "price": ""
     },
     {
       "rank": 240,
-      "symbol": "BKR",
-      "name": "Baker Hughes",
-      "marketcap": "47419498496",
+      "symbol": "AZO",
+      "name": "AutoZone",
+      "marketcap": "48549580800",
       "price": ""
     },
     {
       "rank": 241,
-      "symbol": "WAT",
-      "name": "Waters Corporation",
-      "marketcap": "47334359040",
+      "symbol": "BKR",
+      "name": "Baker Hughes",
+      "marketcap": "48482091008",
       "price": ""
     },
     {
       "rank": 242,
-      "symbol": "AZO",
-      "name": "AutoZone",
-      "marketcap": "47163523072",
+      "symbol": "WAT",
+      "name": "Waters Corporation",
+      "marketcap": "47778611200",
       "price": ""
     },
     {
       "rank": 243,
       "symbol": "KDP",
       "name": "Keurig Dr Pepper",
-      "marketcap": "46840049664",
+      "marketcap": "47696617472",
       "price": ""
     },
     {
       "rank": 244,
-      "symbol": "CMG",
-      "name": "Chipotle Mexican Grill",
-      "marketcap": "46563729408",
+      "symbol": "ZS",
+      "name": "Zscaler",
+      "marketcap": "47502131200",
       "price": ""
     },
     {
       "rank": 245,
-      "symbol": "ZS",
-      "name": "Zscaler",
-      "marketcap": "46405746688",
+      "symbol": "PYPL",
+      "name": "PayPal",
+      "marketcap": "47488733184",
       "price": ""
     },
     {
       "rank": 246,
-      "symbol": "PYPL",
-      "name": "PayPal",
-      "marketcap": "46197063680",
+      "symbol": "P",
+      "name": "Everpure",
+      "marketcap": "47077007360",
       "price": ""
     },
     {
       "rank": 247,
-      "symbol": "FERG",
-      "name": "Ferguson Enterprises",
-      "marketcap": "46012846080",
+      "symbol": "CMG",
+      "name": "Chipotle Mexican Grill",
+      "marketcap": "47019118592",
       "price": ""
     },
     {
       "rank": 248,
-      "symbol": "MSCI",
-      "name": "MSCI",
-      "marketcap": "45936603136",
+      "symbol": "FERG",
+      "name": "Ferguson Enterprises",
+      "marketcap": "46841663488",
       "price": ""
     },
     {
       "rank": 249,
-      "symbol": "LYV",
-      "name": "Live Nation",
-      "marketcap": "45817049088",
+      "symbol": "MSCI",
+      "name": "MSCI",
+      "marketcap": "46764572672",
       "price": ""
     },
     {
       "rank": 250,
-      "symbol": "ADSK",
-      "name": "Autodesk",
-      "marketcap": "45784961024",
+      "symbol": "LYV",
+      "name": "Live Nation",
+      "marketcap": "46550069248",
       "price": ""
     },
     {
       "rank": 251,
-      "symbol": "NTRA",
-      "name": "Natera",
-      "marketcap": "45732978688",
+      "symbol": "IQV",
+      "name": "IQVIA",
+      "marketcap": "45595217920",
       "price": ""
     },
     {
       "rank": 252,
-      "symbol": "P",
-      "name": "Everpure",
-      "marketcap": "45698396160",
+      "symbol": "EXC",
+      "name": "Exelon Corporation",
+      "marketcap": "45587197952",
       "price": ""
     },
     {
       "rank": 253,
-      "symbol": "EXC",
-      "name": "Exelon Corporation",
-      "marketcap": "45142192128",
+      "symbol": "NTRA",
+      "name": "Natera",
+      "marketcap": "45515472896",
       "price": ""
     },
     {
       "rank": 254,
-      "symbol": "XYZ",
-      "name": "Block",
-      "marketcap": "44897845248",
+      "symbol": "ADSK",
+      "name": "Autodesk",
+      "marketcap": "45483360256",
       "price": ""
     },
     {
       "rank": 255,
-      "symbol": "ROP",
-      "name": "Roper Technologies",
-      "marketcap": "44845678592",
+      "symbol": "VYLR",
+      "name": "Vylor Inc.",
+      "marketcap": "45163069440",
       "price": ""
     },
     {
       "rank": 256,
-      "symbol": "IQV",
-      "name": "IQVIA",
-      "marketcap": "44795936768",
+      "symbol": "YUM",
+      "name": "Yum! Brands",
+      "marketcap": "45035266048",
       "price": ""
     },
     {
       "rank": 257,
-      "symbol": "VEEV",
-      "name": "Veeva Systems",
-      "marketcap": "44712214528",
+      "symbol": "BIIB",
+      "name": "Biogen",
+      "marketcap": "45000908800",
       "price": ""
     },
     {
       "rank": 258,
-      "symbol": "VYLR",
-      "name": "Vylor Inc.",
-      "marketcap": "44675936256",
+      "symbol": "XYZ",
+      "name": "Block",
+      "marketcap": "44946206720",
       "price": ""
     },
     {
       "rank": 259,
-      "symbol": "RKT",
-      "name": "Rocket Companies",
-      "marketcap": "44498219008",
+      "symbol": "VEEV",
+      "name": "Veeva Systems",
+      "marketcap": "44934942720",
       "price": ""
     },
     {
       "rank": 260,
-      "symbol": "EBAY",
-      "name": "eBay",
-      "marketcap": "44396068864",
+      "symbol": "ROP",
+      "name": "Roper Technologies",
+      "marketcap": "44777340928",
       "price": ""
     },
     {
       "rank": 261,
-      "symbol": "BIIB",
-      "name": "Biogen",
-      "marketcap": "44078514176",
+      "symbol": "RKT",
+      "name": "Rocket Companies",
+      "marketcap": "44384702464",
       "price": ""
     },
     {
       "rank": 262,
-      "symbol": "YUM",
-      "name": "Yum! Brands",
-      "marketcap": "44072214528",
+      "symbol": "ROK",
+      "name": "Rockwell Automation",
+      "marketcap": "44378722304",
       "price": ""
     },
     {
       "rank": 263,
-      "symbol": "ROK",
-      "name": "Rockwell Automation",
-      "marketcap": "43613704192",
+      "symbol": "SKYD",
+      "name": "Skydance",
+      "marketcap": "44237832192",
       "price": ""
     },
     {
       "rank": 264,
-      "symbol": "SKYD",
-      "name": "Skydance",
-      "marketcap": "43582083072",
+      "symbol": "ARES",
+      "name": "Ares Management",
+      "marketcap": "43921125376",
       "price": ""
     },
     {
       "rank": 265,
-      "symbol": "ARES",
-      "name": "Ares Management",
-      "marketcap": "43224023040",
+      "symbol": "ED",
+      "name": "Consolidated Edison",
+      "marketcap": "43833118720",
       "price": ""
     },
     {
       "rank": 266,
-      "symbol": "ED",
-      "name": "Consolidated Edison",
-      "marketcap": "42986819584",
+      "symbol": "WCN",
+      "name": "Waste Connections",
+      "marketcap": "43645644800",
       "price": ""
     },
     {
       "rank": 267,
-      "symbol": "WCN",
-      "name": "Waste Connections",
-      "marketcap": "42876690432",
+      "symbol": "EBAY",
+      "name": "eBay",
+      "marketcap": "43259060224",
       "price": ""
     },
     {
       "rank": 268,
       "symbol": "STT",
       "name": "State Street Corporation",
-      "marketcap": "42533961728",
+      "marketcap": "43211436032",
       "price": ""
     },
     {
       "rank": 269,
       "symbol": "TKO",
       "name": "TKO Group Holdings",
-      "marketcap": "42270662656",
+      "marketcap": "42821369856",
       "price": ""
     },
     {
       "rank": 270,
       "symbol": "FITB",
       "name": "Fifth Third Bank",
-      "marketcap": "42091823104",
+      "marketcap": "42715336704",
       "price": ""
     },
     {
       "rank": 271,
       "symbol": "AMP",
       "name": "Ameriprise Financial",
-      "marketcap": "41327075328",
+      "marketcap": "42102312960",
       "price": ""
     },
     {
       "rank": 272,
-      "symbol": "FIX",
-      "name": "Comfort Systems USA",
-      "marketcap": "41042313216",
+      "symbol": "CARR",
+      "name": "Carrier Global",
+      "marketcap": "41709805568",
       "price": ""
     },
     {
       "rank": 273,
-      "symbol": "CARR",
-      "name": "Carrier Global",
-      "marketcap": "40801648640",
+      "symbol": "FIX",
+      "name": "Comfort Systems USA",
+      "marketcap": "41679757312",
       "price": ""
     },
     {
       "rank": 274,
       "symbol": "CCL",
       "name": "Carnival Corporation",
-      "marketcap": "40770904064",
+      "marketcap": "40730853376",
       "price": ""
     },
     {
       "rank": 275,
-      "symbol": "KR",
-      "name": "Kroger",
-      "marketcap": "39770968064",
+      "symbol": "OKTA",
+      "name": "Okta",
+      "marketcap": "40324124672",
       "price": ""
     },
     {
       "rank": 276,
-      "symbol": "TTWO",
-      "name": "Take-Two Interactive",
-      "marketcap": "39724830720",
+      "symbol": "KR",
+      "name": "Kroger",
+      "marketcap": "40318889984",
       "price": ""
     },
     {
       "rank": 277,
-      "symbol": "OKTA",
-      "name": "Okta",
-      "marketcap": "39533281280",
+      "symbol": "NTAP",
+      "name": "NetApp",
+      "marketcap": "40297336832",
       "price": ""
     },
     {
       "rank": 278,
-      "symbol": "WDAY",
-      "name": "Workday",
-      "marketcap": "39341400064",
+      "symbol": "CBRE",
+      "name": "CBRE Group",
+      "marketcap": "40289837056",
       "price": ""
     },
     {
       "rank": 279,
-      "symbol": "AIG",
-      "name": "American International Group",
-      "marketcap": "39333957632",
+      "symbol": "MLM",
+      "name": "Martin Marietta Materials",
+      "marketcap": "40255201280",
       "price": ""
     },
     {
       "rank": 280,
-      "symbol": "CBRE",
-      "name": "CBRE Group",
-      "marketcap": "39318614016",
+      "symbol": "PAYX",
+      "name": "Paychex",
+      "marketcap": "40197316608",
       "price": ""
     },
     {
       "rank": 281,
-      "symbol": "NTAP",
-      "name": "NetApp",
-      "marketcap": "39140286464",
+      "symbol": "AIG",
+      "name": "American International Group",
+      "marketcap": "40142721024",
       "price": ""
     },
     {
       "rank": 282,
-      "symbol": "MLM",
-      "name": "Martin Marietta Materials",
-      "marketcap": "39074631680",
+      "symbol": "RVMD",
+      "name": "Revolution Medicines",
+      "marketcap": "39953518592",
       "price": ""
     },
     {
       "rank": 283,
-      "symbol": "PAYX",
-      "name": "Paychex",
-      "marketcap": "38979862528",
+      "symbol": "WDAY",
+      "name": "Workday",
+      "marketcap": "39755517952",
       "price": ""
     },
     {
       "rank": 284,
-      "symbol": "CBOE",
-      "name": "Cboe Global Markets",
-      "marketcap": "38808760320",
+      "symbol": "TTWO",
+      "name": "Take-Two Interactive",
+      "marketcap": "39548850176",
       "price": ""
     },
     {
       "rank": 285,
-      "symbol": "CIEN",
-      "name": "Ciena",
-      "marketcap": "38550634496",
+      "symbol": "CCI",
+      "name": "Crown Castle",
+      "marketcap": "39097466880",
       "price": ""
     },
     {
       "rank": 286,
-      "symbol": "CCI",
-      "name": "Crown Castle",
-      "marketcap": "38450737152",
+      "symbol": "CBOE",
+      "name": "Cboe Global Markets",
+      "marketcap": "38953779200",
       "price": ""
     },
     {
       "rank": 287,
       "symbol": "WEC",
       "name": "WEC Energy Group",
-      "marketcap": "38113759232",
+      "marketcap": "38775033856",
       "price": ""
     },
     {
       "rank": 288,
       "symbol": "SYY",
       "name": "Sysco",
-      "marketcap": "38022991872",
+      "marketcap": "38682636288",
       "price": ""
     },
     {
       "rank": 289,
-      "symbol": "RVMD",
-      "name": "Revolution Medicines",
-      "marketcap": "37939834880",
+      "symbol": "PRU",
+      "name": "Prudential Financial",
+      "marketcap": "38175899648",
       "price": ""
     },
     {
       "rank": 290,
       "symbol": "RKLB",
       "name": "Rocket Lab",
-      "marketcap": "37847953408",
+      "marketcap": "37982547968",
       "price": ""
     },
     {
       "rank": 291,
-      "symbol": "EL",
-      "name": "Estee Lauder",
-      "marketcap": "37504827392",
+      "symbol": "CIEN",
+      "name": "Ciena",
+      "marketcap": "37897162752",
       "price": ""
     },
     {
       "rank": 292,
-      "symbol": "PRU",
-      "name": "Prudential Financial",
-      "marketcap": "37476179968",
+      "symbol": "EL",
+      "name": "Estee Lauder",
+      "marketcap": "37707730944",
       "price": ""
     },
     {
       "rank": 293,
-      "symbol": "INSM",
-      "name": "Insmed",
-      "marketcap": "37373014016",
+      "symbol": "PEG",
+      "name": "PSEG",
+      "marketcap": "37677797376",
       "price": ""
     },
     {
       "rank": 294,
-      "symbol": "PEG",
-      "name": "PSEG",
-      "marketcap": "37029724160",
+      "symbol": "INSM",
+      "name": "Insmed",
+      "marketcap": "37324664832",
       "price": ""
     },
     {
       "rank": 295,
-      "symbol": "ALAB",
-      "name": "Astera Labs",
-      "marketcap": "36417593344",
+      "symbol": "VMC",
+      "name": "Vulcan Materials",
+      "marketcap": "36737306624",
       "price": ""
     },
     {
       "rank": 296,
       "symbol": "MCHP",
       "name": "Microchip Technology",
-      "marketcap": "35994947584",
+      "marketcap": "36626251776",
       "price": ""
     },
     {
       "rank": 297,
-      "symbol": "VMC",
-      "name": "Vulcan Materials",
-      "marketcap": "35736223744",
+      "symbol": "ALAB",
+      "name": "Astera Labs",
+      "marketcap": "36188631040",
       "price": ""
     },
     {
       "rank": 298,
       "symbol": "GEHC",
       "name": "GE HealthCare Technologies",
-      "marketcap": "35510906880",
+      "marketcap": "36003733504",
       "price": ""
     },
     {
       "rank": 299,
       "symbol": "AXON",
       "name": "Axon Enterprise",
-      "marketcap": "35178115072",
+      "marketcap": "35873554432",
       "price": ""
     },
     {
       "rank": 300,
-      "symbol": "ILMN",
-      "name": "Illumina",
-      "marketcap": "35149463552",
+      "symbol": "ODFL",
+      "name": "Old Dominion Freight Line",
+      "marketcap": "35480068096",
       "price": ""
     },
     {
       "rank": 301,
-      "symbol": "TER",
-      "name": "Teradyne",
-      "marketcap": "34959454208",
+      "symbol": "ILMN",
+      "name": "Illumina",
+      "marketcap": "35191799808",
       "price": ""
     },
     {
       "rank": 302,
-      "symbol": "ODFL",
-      "name": "Old Dominion Freight Line",
-      "marketcap": "34952605696",
+      "symbol": "UAL",
+      "name": "United Airlines Holdings",
+      "marketcap": "35182813184",
       "price": ""
     },
     {
       "rank": 303,
       "symbol": "DHI",
       "name": "D. R. Horton",
-      "marketcap": "34744520704",
+      "marketcap": "35148156928",
       "price": ""
     },
     {
       "rank": 304,
-      "symbol": "HIG",
-      "name": "The Hartford",
-      "marketcap": "34210195456",
+      "symbol": "HSY",
+      "name": "The Hershey Company",
+      "marketcap": "35119312896",
       "price": ""
     },
     {
       "rank": 305,
-      "symbol": "HSY",
-      "name": "The Hershey Company",
-      "marketcap": "34158626816",
+      "symbol": "EXR",
+      "name": "Extra Space Storage",
+      "marketcap": "34714656768",
       "price": ""
     },
     {
       "rank": 306,
-      "symbol": "UAL",
-      "name": "United Airlines Holdings",
-      "marketcap": "34117158912",
+      "symbol": "SN",
+      "name": "SharkNinja",
+      "marketcap": "34654363648",
       "price": ""
     },
     {
       "rank": 307,
-      "symbol": "EXR",
-      "name": "Extra Space Storage",
-      "marketcap": "34097285120",
+      "symbol": "HIG",
+      "name": "The Hartford",
+      "marketcap": "34571202560",
       "price": ""
     },
     {
       "rank": 308,
       "symbol": "IRM",
       "name": "Iron Mountain",
-      "marketcap": "33714784256",
+      "marketcap": "34417672192",
       "price": ""
     },
     {
       "rank": 309,
-      "symbol": "ZTS",
-      "name": "Zoetis",
-      "marketcap": "33626726400",
+      "symbol": "TER",
+      "name": "Teradyne",
+      "marketcap": "34402091008",
       "price": ""
     },
     {
       "rank": 310,
-      "symbol": "RMD",
-      "name": "ResMed",
-      "marketcap": "33587501056",
+      "symbol": "ZTS",
+      "name": "Zoetis",
+      "marketcap": "34272768000",
       "price": ""
     },
     {
       "rank": 311,
-      "symbol": "MTD",
-      "name": "Mettler Toledo",
-      "marketcap": "33253572608",
+      "symbol": "RMD",
+      "name": "ResMed",
+      "marketcap": "34209208320",
       "price": ""
     },
     {
       "rank": 312,
       "symbol": "SUNB",
       "name": "Sunbelt Rentals",
-      "marketcap": "33231933440",
+      "marketcap": "33793310720",
       "price": ""
     },
     {
       "rank": 313,
-      "symbol": "SN",
-      "name": "SharkNinja",
-      "marketcap": "33221296128",
+      "symbol": "MTD",
+      "name": "Mettler Toledo",
+      "marketcap": "33664907264",
       "price": ""
     },
     {
       "rank": 314,
-      "symbol": "CPNG",
-      "name": "Coupang",
-      "marketcap": "32924508160",
+      "symbol": "PCG",
+      "name": "PG&amp;E Corporation",
+      "marketcap": "33058469888",
       "price": ""
     },
     {
       "rank": 315,
-      "symbol": "PCG",
-      "name": "PG&amp;E Corporation",
-      "marketcap": "32463812608",
+      "symbol": "CPNG",
+      "name": "Coupang",
+      "marketcap": "33049968640",
       "price": ""
     },
     {
       "rank": 316,
-      "symbol": "CNC",
-      "name": "Centene",
-      "marketcap": "31585337344",
+      "symbol": "CHTR",
+      "name": "Charter Communications",
+      "marketcap": "33029640192",
       "price": ""
     },
     {
       "rank": 317,
-      "symbol": "CHTR",
-      "name": "Charter Communications",
-      "marketcap": "31457566720",
+      "symbol": "CRWV",
+      "name": "CoreWeave",
+      "marketcap": "32126320640",
       "price": ""
     },
     {
       "rank": 318,
-      "symbol": "STLD",
-      "name": "Steel Dynamics",
-      "marketcap": "31124297728",
+      "symbol": "CBRS",
+      "name": "Cerebras Systems",
+      "marketcap": "31908769792",
       "price": ""
     },
     {
       "rank": 319,
-      "symbol": "TDY",
-      "name": "Teledyne Technologies",
-      "marketcap": "31117393920",
+      "symbol": "CNC",
+      "name": "Centene",
+      "marketcap": "31857625088",
       "price": ""
     },
     {
       "rank": 320,
-      "symbol": "CBRS",
-      "name": "Cerebras Systems",
-      "marketcap": "31077699584",
+      "symbol": "STLD",
+      "name": "Steel Dynamics",
+      "marketcap": "31680366592",
       "price": ""
     },
     {
       "rank": 321,
       "symbol": "LH",
       "name": "LabCorp",
-      "marketcap": "30770741248",
+      "marketcap": "30959122432",
       "price": ""
     },
     {
       "rank": 322,
-      "symbol": "DG",
-      "name": "Dollar General",
-      "marketcap": "30679257088",
+      "symbol": "JBL",
+      "name": "Jabil",
+      "marketcap": "30889009152",
       "price": ""
     },
     {
       "rank": 323,
-      "symbol": "JBL",
-      "name": "Jabil",
-      "marketcap": "30642669568",
+      "symbol": "TDY",
+      "name": "Teledyne Technologies",
+      "marketcap": "30717798400",
       "price": ""
     },
     {
       "rank": 324,
-      "symbol": "AWK",
-      "name": "American Water",
-      "marketcap": "30510798848",
+      "symbol": "VRSN",
+      "name": "VeriSign",
+      "marketcap": "30710589440",
       "price": ""
     },
     {
       "rank": 325,
-      "symbol": "VRSN",
-      "name": "VeriSign",
-      "marketcap": "30311426048",
+      "symbol": "AWK",
+      "name": "American Water",
+      "marketcap": "30620303360",
       "price": ""
     },
     {
       "rank": 326,
       "symbol": "EQT",
       "name": "EQT Corporation",
-      "marketcap": "30276593664",
+      "marketcap": "30495535104",
       "price": ""
     },
     {
       "rank": 327,
-      "symbol": "DXCM",
-      "name": "DexCom",
-      "marketcap": "29962874880",
+      "symbol": "ATI",
+      "name": "ATI Inc.",
+      "marketcap": "30467749888",
       "price": ""
     },
     {
       "rank": 328,
-      "symbol": "AEE",
-      "name": "Ameren",
-      "marketcap": "29859401728",
+      "symbol": "DG",
+      "name": "Dollar General",
+      "marketcap": "30467420160",
       "price": ""
     },
     {
       "rank": 329,
-      "symbol": "CPAY",
-      "name": "Corpay",
-      "marketcap": "29689325568",
+      "symbol": "DXCM",
+      "name": "DexCom",
+      "marketcap": "30440253440",
       "price": ""
     },
     {
       "rank": 330,
-      "symbol": "EME",
-      "name": "Emcor",
-      "marketcap": "29661431808",
+      "symbol": "AEE",
+      "name": "Ameren",
+      "marketcap": "30388353024",
       "price": ""
     },
     {
       "rank": 331,
-      "symbol": "DGX",
-      "name": "Quest Diagnostics",
-      "marketcap": "29646839808",
+      "symbol": "EME",
+      "name": "Emcor",
+      "marketcap": "30213523456",
       "price": ""
     },
     {
       "rank": 332,
-      "symbol": "CQP",
-      "name": "Cheniere Energy\nPartners",
-      "marketcap": "29469433856",
+      "symbol": "CPAY",
+      "name": "Corpay",
+      "marketcap": "30121136128",
       "price": ""
     },
     {
       "rank": 333,
-      "symbol": "CRWV",
-      "name": "CoreWeave",
-      "marketcap": "29434580992",
+      "symbol": "CQP",
+      "name": "Cheniere Energy\nPartners",
+      "marketcap": "30001895424",
       "price": ""
     },
     {
       "rank": 334,
-      "symbol": "RBRK",
-      "name": "Rubrik",
-      "marketcap": "29361719296",
+      "symbol": "ECHO",
+      "name": "EchoStar",
+      "marketcap": "29938741248",
       "price": ""
     },
     {
       "rank": 335,
-      "symbol": "ADM",
-      "name": "Archer Daniels Midland (ADM)",
-      "marketcap": "29330900992",
+      "symbol": "RBRK",
+      "name": "Rubrik",
+      "marketcap": "29874198528",
       "price": ""
     },
     {
       "rank": 336,
-      "symbol": "CPRT",
-      "name": "Copart",
-      "marketcap": "29290575872",
+      "symbol": "DGX",
+      "name": "Quest Diagnostics",
+      "marketcap": "29838272512",
       "price": ""
     },
     {
       "rank": 337,
-      "symbol": "RJF",
-      "name": "Raymond James Financial",
-      "marketcap": "29284659200",
+      "symbol": "CPRT",
+      "name": "Copart",
+      "marketcap": "29779040256",
       "price": ""
     },
     {
       "rank": 338,
-      "symbol": "ECHO",
-      "name": "EchoStar",
-      "marketcap": "29237485568",
+      "symbol": "RJF",
+      "name": "Raymond James Financial",
+      "marketcap": "29601933312",
       "price": ""
     },
     {
       "rank": 339,
-      "symbol": "ATI",
-      "name": "ATI Inc.",
-      "marketcap": "29211389952",
+      "symbol": "ADM",
+      "name": "Archer Daniels Midland (ADM)",
+      "marketcap": "29454639104",
       "price": ""
     },
     {
       "rank": 340,
+      "symbol": "HPQ",
+      "name": "HP",
+      "marketcap": "29178697728",
+      "price": ""
+    },
+    {
+      "rank": 341,
       "symbol": "VG",
       "name": "Venture Global",
       "marketcap": "29104025600",
       "price": ""
     },
     {
-      "rank": 341,
-      "symbol": "EXPE",
-      "name": "Expedia Group",
-      "marketcap": "28359415808",
-      "price": ""
-    },
-    {
       "rank": 342,
-      "symbol": "CASY",
-      "name": "Casey's General Stores",
-      "marketcap": "28355135488",
+      "symbol": "KHC",
+      "name": "Kraft Heinz",
+      "marketcap": "29086676992",
       "price": ""
     },
     {
       "rank": 343,
-      "symbol": "FWONK",
-      "name": "Formula One Group",
-      "marketcap": "28291684352",
+      "symbol": "CASY",
+      "name": "Casey's General Stores",
+      "marketcap": "28911052800",
       "price": ""
     },
     {
       "rank": 344,
-      "symbol": "VLTO",
-      "name": "Veralto",
-      "marketcap": "28187430912",
+      "symbol": "MSTR",
+      "name": "Strategy \n (MicroStrategy)",
+      "marketcap": "28708198400",
       "price": ""
     },
     {
       "rank": 345,
-      "symbol": "HPQ",
-      "name": "HP",
-      "marketcap": "28151156736",
+      "symbol": "DTE",
+      "name": "DTE Energy",
+      "marketcap": "28682790912",
       "price": ""
     },
     {
       "rank": 346,
-      "symbol": "DTE",
-      "name": "DTE Energy",
-      "marketcap": "28045811712",
+      "symbol": "FWONK",
+      "name": "Formula One Group",
+      "marketcap": "28678649856",
       "price": ""
     },
     {
       "rank": 347,
-      "symbol": "ATO",
-      "name": "Atmos Energy",
-      "marketcap": "28043911168",
+      "symbol": "VLTO",
+      "name": "Veralto",
+      "marketcap": "28605636608",
       "price": ""
     },
     {
       "rank": 348,
-      "symbol": "NTRS",
-      "name": "Northern Trust",
-      "marketcap": "28022548480",
+      "symbol": "ATO",
+      "name": "Atmos Energy",
+      "marketcap": "28416673792",
       "price": ""
     },
     {
       "rank": 349,
-      "symbol": "KHC",
-      "name": "Kraft Heinz",
-      "marketcap": "27985717248",
+      "symbol": "NTRS",
+      "name": "Northern Trust",
+      "marketcap": "28352180224",
       "price": ""
     },
     {
       "rank": 350,
-      "symbol": "FOX",
-      "name": "Fox Corporation",
-      "marketcap": "27573159936",
+      "symbol": "EXPE",
+      "name": "Expedia Group",
+      "marketcap": "27969306624",
       "price": ""
     },
     {
       "rank": 351,
-      "symbol": "DRI",
-      "name": "Darden Restaurants",
-      "marketcap": "27549243392",
+      "symbol": "FOX",
+      "name": "Fox Corporation",
+      "marketcap": "27910598656",
       "price": ""
     },
     {
       "rank": 352,
       "symbol": "WRB",
       "name": "W. R. Berkley",
-      "marketcap": "27443871744",
+      "marketcap": "27811672064",
       "price": ""
     },
     {
       "rank": 353,
       "symbol": "CINF",
       "name": "Cincinnati Financial",
-      "marketcap": "27366285312",
+      "marketcap": "27716288512",
       "price": ""
     },
     {
       "rank": 354,
-      "symbol": "DLTR",
-      "name": "Dollar Tree",
-      "marketcap": "27333888000",
+      "symbol": "DRI",
+      "name": "Darden Restaurants",
+      "marketcap": "27704250368",
       "price": ""
     },
     {
       "rank": 355,
-      "symbol": "MTB",
-      "name": "M&T Bank",
-      "marketcap": "27137794048",
+      "symbol": "VRSK",
+      "name": "Verisk Analytics",
+      "marketcap": "27639308288",
       "price": ""
     },
     {
       "rank": 356,
-      "symbol": "TWLO",
-      "name": "Twilio",
-      "marketcap": "27098572800",
+      "symbol": "MTB",
+      "name": "M&T Bank",
+      "marketcap": "27549452288",
       "price": ""
     },
     {
       "rank": 357,
-      "symbol": "VRSK",
-      "name": "Verisk Analytics",
-      "marketcap": "27022893056",
+      "symbol": "HBAN",
+      "name": "Huntington Bancshares",
+      "marketcap": "27389112320",
       "price": ""
     },
     {
       "rank": 358,
-      "symbol": "OTIS",
-      "name": "Otis Worldwide",
-      "marketcap": "26920040448",
+      "symbol": "DLTR",
+      "name": "Dollar Tree",
+      "marketcap": "27387803648",
       "price": ""
     },
     {
       "rank": 359,
-      "symbol": "CTSH",
-      "name": "Cognizant Technology Solutions",
-      "marketcap": "26844176384",
+      "symbol": "TWLO",
+      "name": "Twilio",
+      "marketcap": "27267231744",
       "price": ""
     },
     {
       "rank": 360,
-      "symbol": "TW",
-      "name": "Tradeweb",
-      "marketcap": "26805319680",
+      "symbol": "OTIS",
+      "name": "Otis Worldwide",
+      "marketcap": "27159887872",
       "price": ""
     },
     {
       "rank": 361,
-      "symbol": "MSTR",
-      "name": "Strategy \n (MicroStrategy)",
-      "marketcap": "26795769856",
+      "symbol": "CTSH",
+      "name": "Cognizant Technology Solutions",
+      "marketcap": "27107926016",
       "price": ""
     },
     {
       "rank": 362,
-      "symbol": "HBAN",
-      "name": "Huntington Bancshares",
-      "marketcap": "26764343296",
+      "symbol": "CNP",
+      "name": "CenterPoint Energy",
+      "marketcap": "27072004096",
       "price": ""
     },
     {
       "rank": 363,
-      "symbol": "LSCC",
-      "name": "Lattice Semiconductor",
-      "marketcap": "26650251264",
+      "symbol": "TW",
+      "name": "Tradeweb",
+      "marketcap": "27030161408",
       "price": ""
     },
     {
       "rank": 364,
-      "symbol": "CNP",
-      "name": "CenterPoint Energy",
-      "marketcap": "26601359360",
+      "symbol": "FISV",
+      "name": "Fiserv",
+      "marketcap": "26948216832",
       "price": ""
     },
     {
       "rank": 365,
-      "symbol": "ON",
-      "name": "ON Semiconductor",
-      "marketcap": "26494701568",
+      "symbol": "COIN",
+      "name": "Coinbase",
+      "marketcap": "26931736576",
       "price": ""
     },
     {
       "rank": 366,
-      "symbol": "FE",
-      "name": "FirstEnergy",
-      "marketcap": "26387920896",
+      "symbol": "ON",
+      "name": "ON Semiconductor",
+      "marketcap": "26856734720",
       "price": ""
     },
     {
       "rank": 367,
-      "symbol": "WST",
-      "name": "West Pharmaceutical Services",
-      "marketcap": "26377848832",
+      "symbol": "FE",
+      "name": "FirstEnergy",
+      "marketcap": "26803431424",
       "price": ""
     },
     {
       "rank": 368,
-      "symbol": "FISV",
-      "name": "Fiserv",
-      "marketcap": "26182068224",
+      "symbol": "WST",
+      "name": "West Pharmaceutical Services",
+      "marketcap": "26719188992",
       "price": ""
     },
     {
       "rank": 369,
       "symbol": "VICI",
       "name": "VICI Properties",
-      "marketcap": "26150782976",
+      "marketcap": "26525151232",
       "price": ""
     },
     {
       "rank": 370,
-      "symbol": "DOV",
-      "name": "Dover Corporation",
-      "marketcap": "26030936064",
+      "symbol": "ES",
+      "name": "Eversource Energy",
+      "marketcap": "26484000768",
       "price": ""
     },
     {
       "rank": 371,
-      "symbol": "EXPD",
-      "name": "Expeditors International",
-      "marketcap": "25900892160",
+      "symbol": "LSCC",
+      "name": "Lattice Semiconductor",
+      "marketcap": "26368643072",
       "price": ""
     },
     {
       "rank": 372,
-      "symbol": "ES",
-      "name": "Eversource Energy",
-      "marketcap": "25881321472",
+      "symbol": "EXPD",
+      "name": "Expeditors International",
+      "marketcap": "26197846016",
       "price": ""
     },
     {
       "rank": 373,
       "symbol": "CHD",
       "name": "Church & Dwight",
-      "marketcap": "25880913920",
+      "marketcap": "26140549120",
       "price": ""
     },
     {
       "rank": 374,
-      "symbol": "COIN",
-      "name": "Coinbase",
-      "marketcap": "25703233536",
+      "symbol": "DOV",
+      "name": "Dover Corporation",
+      "marketcap": "26094778368",
       "price": ""
     },
     {
       "rank": 375,
-      "symbol": "ULTA",
-      "name": "ULTA Beauty",
-      "marketcap": "25646827520",
+      "symbol": "PPG",
+      "name": "PPG Industries",
+      "marketcap": "25840883712",
       "price": ""
     },
     {
       "rank": 376,
-      "symbol": "PPG",
-      "name": "PPG Industries",
-      "marketcap": "25547085824",
+      "symbol": "ULTA",
+      "name": "ULTA Beauty",
+      "marketcap": "25714843648",
       "price": ""
     },
     {
       "rank": 377,
-      "symbol": "ZM",
-      "name": "Zoom",
-      "marketcap": "25434460160",
+      "symbol": "HAL",
+      "name": "Halliburton",
+      "marketcap": "25649188864",
       "price": ""
     },
     {
       "rank": 378,
-      "symbol": "IOT",
-      "name": "Samsara",
-      "marketcap": "25403490304",
+      "symbol": "FFIV",
+      "name": "F5",
+      "marketcap": "25626933248",
       "price": ""
     },
     {
       "rank": 379,
-      "symbol": "FFIV",
-      "name": "F5",
-      "marketcap": "25330296832",
+      "symbol": "ZM",
+      "name": "Zoom",
+      "marketcap": "25608212480",
       "price": ""
     },
     {
       "rank": 380,
-      "symbol": "HAL",
-      "name": "Halliburton",
-      "marketcap": "25086742528",
+      "symbol": "TPR",
+      "name": "Tapestry",
+      "marketcap": "25521596416",
       "price": ""
     },
     {
       "rank": 381,
-      "symbol": "PPL",
-      "name": "PPL",
-      "marketcap": "24863260672",
+      "symbol": "IOT",
+      "name": "Samsara",
+      "marketcap": "25344739328",
       "price": ""
     },
     {
       "rank": 382,
-      "symbol": "EIX",
-      "name": "Edison International",
-      "marketcap": "24649469952",
+      "symbol": "PPL",
+      "name": "PPL",
+      "marketcap": "25186942976",
       "price": ""
     },
     {
       "rank": 383,
-      "symbol": "THC",
-      "name": "Tenet Healthcare",
-      "marketcap": "24596670464",
+      "symbol": "EIX",
+      "name": "Edison International",
+      "marketcap": "24949602304",
       "price": ""
     },
     {
       "rank": 384,
       "symbol": "OMC",
       "name": "Omnicom Group",
-      "marketcap": "24299794432",
+      "marketcap": "24897331200",
       "price": ""
     },
     {
       "rank": 385,
-      "symbol": "TPR",
-      "name": "Tapestry",
-      "marketcap": "24065409024",
+      "symbol": "THC",
+      "name": "Tenet Healthcare",
+      "marketcap": "24727992320",
       "price": ""
     },
     {
       "rank": 386,
       "symbol": "BRO",
       "name": "Brown &amp; Brown",
-      "marketcap": "24047659008",
+      "marketcap": "24611532800",
       "price": ""
     },
     {
       "rank": 387,
       "symbol": "ARXS",
       "name": "Arxis, Inc.",
-      "marketcap": "23742232576",
+      "marketcap": "24168865792",
       "price": ""
     },
     {
       "rank": 388,
-      "symbol": "GH",
-      "name": "Guardant Health",
-      "marketcap": "23695337472",
+      "symbol": "UTHR",
+      "name": "United Therapeutics",
+      "marketcap": "23965528064",
       "price": ""
     },
     {
       "rank": 389,
-      "symbol": "UTHR",
-      "name": "United Therapeutics",
-      "marketcap": "23693813760",
+      "symbol": "GPN",
+      "name": "Global Payments",
+      "marketcap": "23904552960",
       "price": ""
     },
     {
       "rank": 390,
-      "symbol": "USFD",
-      "name": "US Foods",
-      "marketcap": "23626829824",
+      "symbol": "GH",
+      "name": "Guardant Health",
+      "marketcap": "23878649856",
       "price": ""
     },
     {
       "rank": 391,
-      "symbol": "GPN",
-      "name": "Global Payments",
-      "marketcap": "23539353600",
+      "symbol": "U",
+      "name": "Unity Software",
+      "marketcap": "23740397568",
       "price": ""
     },
     {
       "rank": 392,
-      "symbol": "INCY",
-      "name": "Incyte",
-      "marketcap": "23249133568",
+      "symbol": "USFD",
+      "name": "US Foods",
+      "marketcap": "23635415040",
       "price": ""
     },
     {
       "rank": 393,
-      "symbol": "ALNY",
-      "name": "Alnylam Pharmaceuticals",
-      "marketcap": "22986366976",
+      "symbol": "HUBB",
+      "name": "Hubbell",
+      "marketcap": "23502082048",
       "price": ""
     },
     {
       "rank": 394,
-      "symbol": "CFG",
-      "name": "Citizens Financial Group",
-      "marketcap": "22950928384",
+      "symbol": "CDW",
+      "name": "CDW Corporation",
+      "marketcap": "23471640576",
       "price": ""
     },
     {
       "rank": 395,
-      "symbol": "CDW",
-      "name": "CDW Corporation",
-      "marketcap": "22862569472",
+      "symbol": "CFG",
+      "name": "Citizens Financial Group",
+      "marketcap": "23441385472",
       "price": ""
     },
     {
       "rank": 396,
-      "symbol": "Q",
-      "name": "Qnity Electronics",
-      "marketcap": "22858891264",
+      "symbol": "INCY",
+      "name": "Incyte",
+      "marketcap": "23428507648",
       "price": ""
     },
     {
       "rank": 397,
-      "symbol": "U",
-      "name": "Unity Software",
-      "marketcap": "22857179136",
+      "symbol": "AFRM",
+      "name": "Affirm",
+      "marketcap": "23330940928",
       "price": ""
     },
     {
       "rank": 398,
-      "symbol": "HUBB",
-      "name": "Hubbell",
-      "marketcap": "22841114624",
+      "symbol": "MKL",
+      "name": "Markel Group",
+      "marketcap": "23063236608",
       "price": ""
     },
     {
       "rank": 399,
-      "symbol": "MDB",
-      "name": "MongoDB",
-      "marketcap": "22747803648",
+      "symbol": "ALNY",
+      "name": "Alnylam Pharmaceuticals",
+      "marketcap": "23037263872",
       "price": ""
     },
     {
       "rank": 400,
-      "symbol": "MKL",
-      "name": "Markel Group",
-      "marketcap": "22723260416",
+      "symbol": "NRG",
+      "name": "NRG Energy",
+      "marketcap": "22986827776",
       "price": ""
     },
     {
       "rank": 401,
-      "symbol": "NRG",
-      "name": "NRG Energy",
-      "marketcap": "22644494336",
+      "symbol": "MDB",
+      "name": "MongoDB",
+      "marketcap": "22712379392",
       "price": ""
     },
     {
       "rank": 402,
-      "symbol": "AFRM",
-      "name": "Affirm",
-      "marketcap": "22591889408",
+      "symbol": "STZ",
+      "name": "Constellation Brands",
+      "marketcap": "22657431552",
       "price": ""
     },
     {
       "rank": 403,
-      "symbol": "VTRS",
-      "name": "Viatris",
-      "marketcap": "22562230272",
+      "symbol": "XYL",
+      "name": "Xylem",
+      "marketcap": "22591750144",
       "price": ""
     },
     {
       "rank": 404,
-      "symbol": "STZ",
-      "name": "Constellation Brands",
-      "marketcap": "22493284352",
+      "symbol": "Q",
+      "name": "Qnity Electronics",
+      "marketcap": "22507698176",
       "price": ""
     },
     {
       "rank": 405,
       "symbol": "RL",
       "name": "Ralph Lauren",
-      "marketcap": "22301437952",
+      "marketcap": "22507112448",
       "price": ""
     },
     {
       "rank": 406,
-      "symbol": "BR",
-      "name": "Broadridge Financial Solutions",
-      "marketcap": "22250260480",
+      "symbol": "VTRS",
+      "name": "Viatris",
+      "marketcap": "22447585280",
       "price": ""
     },
     {
       "rank": 407,
-      "symbol": "XYL",
-      "name": "Xylem",
-      "marketcap": "22185828352",
+      "symbol": "XPO",
+      "name": "XPO Logistics",
+      "marketcap": "22433787904",
       "price": ""
     },
     {
       "rank": 408,
-      "symbol": "ENTG",
-      "name": "Entegris",
-      "marketcap": "22113216512",
+      "symbol": "BR",
+      "name": "Broadridge Financial Solutions",
+      "marketcap": "22428966912",
       "price": ""
     },
     {
       "rank": 409,
       "symbol": "RDDT",
       "name": "Reddit",
-      "marketcap": "22057097216",
+      "marketcap": "22257913856",
       "price": ""
     },
     {
       "rank": 410,
-      "symbol": "XPO",
-      "name": "XPO Logistics",
-      "marketcap": "21932800000",
+      "symbol": "CMS",
+      "name": "CMS Energy",
+      "marketcap": "22251737088",
       "price": ""
     },
     {
       "rank": 411,
-      "symbol": "CMS",
-      "name": "CMS Energy",
-      "marketcap": "21847162880",
+      "symbol": "WWD",
+      "name": "Woodward",
+      "marketcap": "22009737216",
       "price": ""
     },
     {
       "rank": 412,
       "symbol": "FCNCA",
       "name": "First Citizens BancShares",
-      "marketcap": "21672351744",
+      "marketcap": "22000779264",
       "price": ""
     },
     {
       "rank": 413,
-      "symbol": "WWD",
-      "name": "Woodward",
-      "marketcap": "21602537472",
+      "symbol": "ENTG",
+      "name": "Entegris",
+      "marketcap": "21992503296",
       "price": ""
     },
     {
       "rank": 414,
-      "symbol": "RGLD",
-      "name": "Royal Gold",
-      "marketcap": "21601941504",
+      "symbol": "LVS",
+      "name": "Las Vegas Sands",
+      "marketcap": "21988642816",
       "price": ""
     },
     {
       "rank": 415,
       "symbol": "TSN",
       "name": "Tyson Foods",
-      "marketcap": "21493028864",
+      "marketcap": "21986764800",
       "price": ""
     },
     {
       "rank": 416,
-      "symbol": "PTC",
-      "name": "PTC",
-      "marketcap": "21397381120",
+      "symbol": "RGLD",
+      "name": "Royal Gold",
+      "marketcap": "21986619392",
       "price": ""
     },
     {
       "rank": 417,
       "symbol": "L",
       "name": "Loews Corporation",
-      "marketcap": "21253871616",
+      "marketcap": "21508675584",
       "price": ""
     },
     {
       "rank": 418,
-      "symbol": "GFS",
-      "name": "GlobalFoundries",
-      "marketcap": "21026967552",
+      "symbol": "PTC",
+      "name": "PTC",
+      "marketcap": "21471518720",
       "price": ""
     },
     {
       "rank": 419,
-      "symbol": "LVS",
-      "name": "Las Vegas Sands",
-      "marketcap": "21015642112",
+      "symbol": "LUV",
+      "name": "Southwest Airlines",
+      "marketcap": "21371144192",
       "price": ""
     },
     {
       "rank": 420,
-      "symbol": "PHM",
-      "name": "PulteGroup",
-      "marketcap": "20759461888",
+      "symbol": "PFG",
+      "name": "Principal Financial Group",
+      "marketcap": "21127211008",
       "price": ""
     },
     {
       "rank": 421,
-      "symbol": "VNOM",
-      "name": "Viper Energy",
-      "marketcap": "20704641024",
+      "symbol": "GFS",
+      "name": "GlobalFoundries",
+      "marketcap": "20993519616",
       "price": ""
     },
     {
       "rank": 422,
-      "symbol": "RS",
-      "name": "Reliance",
-      "marketcap": "20699226112",
+      "symbol": "PHM",
+      "name": "PulteGroup",
+      "marketcap": "20973002752",
       "price": ""
     },
     {
       "rank": 423,
-      "symbol": "JBHT",
-      "name": "J. B. Hunt",
-      "marketcap": "20699217920",
+      "symbol": "RS",
+      "name": "Reliance",
+      "marketcap": "20939163648",
       "price": ""
     },
     {
       "rank": 424,
-      "symbol": "PFG",
-      "name": "Principal Financial Group",
-      "marketcap": "20696086528",
+      "symbol": "NI",
+      "name": "NiSource",
+      "marketcap": "20937537536",
       "price": ""
     },
     {
       "rank": 425,
-      "symbol": "SYM",
-      "name": "Symbotic",
-      "marketcap": "20631791616",
+      "symbol": "JBHT",
+      "name": "J. B. Hunt",
+      "marketcap": "20910823424",
       "price": ""
     },
     {
       "rank": 426,
-      "symbol": "NI",
-      "name": "NiSource",
-      "marketcap": "20601767936",
+      "symbol": "RF",
+      "name": "Regions Financial",
+      "marketcap": "20839202816",
       "price": ""
     },
     {
       "rank": 427,
-      "symbol": "WSM",
-      "name": "Williams-Sonoma",
-      "marketcap": "20534759424",
+      "symbol": "VNOM",
+      "name": "Viper Energy",
+      "marketcap": "20793612288",
       "price": ""
     },
     {
       "rank": 428,
-      "symbol": "RF",
-      "name": "Regions Financial",
-      "marketcap": "20516640768",
+      "symbol": "PKG",
+      "name": "Packaging Corporation of America",
+      "marketcap": "20749256704",
       "price": ""
     },
     {
       "rank": 429,
-      "symbol": "ITT",
-      "name": "ITT",
-      "marketcap": "20458020864",
+      "symbol": "WSM",
+      "name": "Williams-Sonoma",
+      "marketcap": "20730261504",
       "price": ""
     },
     {
       "rank": 430,
-      "symbol": "LUV",
-      "name": "Southwest Airlines",
-      "marketcap": "20294019072",
+      "symbol": "ITT",
+      "name": "ITT",
+      "marketcap": "20670316544",
       "price": ""
     },
     {
       "rank": 431,
-      "symbol": "PKG",
-      "name": "Packaging Corporation of America",
-      "marketcap": "20287746048",
+      "symbol": "SYM",
+      "name": "Symbotic",
+      "marketcap": "20656044032",
       "price": ""
     },
     {
       "rank": 432,
-      "symbol": "TROW",
-      "name": "T. Rowe Price",
-      "marketcap": "20050503680",
+      "symbol": "FTAI",
+      "name": "FTAI Aviation",
+      "marketcap": "20463564800",
       "price": ""
     },
     {
       "rank": 433,
-      "symbol": "DD",
-      "name": "Dupont De Nemours",
-      "marketcap": "19930212352",
+      "symbol": "TROW",
+      "name": "T. Rowe Price",
+      "marketcap": "20291563520",
       "price": ""
     },
     {
       "rank": 434,
       "symbol": "EFX",
       "name": "Equifax",
-      "marketcap": "19929194496",
+      "marketcap": "20262694912",
       "price": ""
     },
     {
       "rank": 435,
-      "symbol": "EXE",
-      "name": "Expand Energy",
-      "marketcap": "19836925952",
+      "symbol": "ZBH",
+      "name": "Zimmer Biomet",
+      "marketcap": "20180142080",
       "price": ""
     },
     {
       "rank": 436,
-      "symbol": "SBAC",
-      "name": "SBA Communications",
-      "marketcap": "19757774848",
+      "symbol": "DD",
+      "name": "Dupont De Nemours",
+      "marketcap": "20127684608",
       "price": ""
     },
     {
       "rank": 437,
-      "symbol": "MTSI",
-      "name": "MACOM Technology Solutions",
-      "marketcap": "19643793408",
+      "symbol": "SBAC",
+      "name": "SBA Communications",
+      "marketcap": "20109699072",
       "price": ""
     },
     {
       "rank": 438,
-      "symbol": "ZBH",
-      "name": "Zimmer Biomet",
-      "marketcap": "19627520000",
+      "symbol": "LPLA",
+      "name": "LPL Financial",
+      "marketcap": "19971692544",
       "price": ""
     },
     {
       "rank": 439,
-      "symbol": "IFF",
-      "name": "International Flavors & Fragrances",
-      "marketcap": "19618158592",
+      "symbol": "TOST",
+      "name": "Toast",
+      "marketcap": "19968968704",
       "price": ""
     },
     {
       "rank": 440,
       "symbol": "SYF",
       "name": "Synchrony Financial",
-      "marketcap": "19521970176",
+      "marketcap": "19964166144",
       "price": ""
     },
     {
       "rank": 441,
       "symbol": "APG",
       "name": "APi Group",
-      "marketcap": "19515111424",
+      "marketcap": "19940368384",
       "price": ""
     },
     {
       "rank": 442,
-      "symbol": "EVRG",
-      "name": "Evergy",
-      "marketcap": "19505432576",
+      "symbol": "EXE",
+      "name": "Expand Energy",
+      "marketcap": "19894665216",
       "price": ""
     },
     {
       "rank": 443,
-      "symbol": "RIVN",
-      "name": "Rivian",
-      "marketcap": "19445778432",
+      "symbol": "EVRG",
+      "name": "Evergy",
+      "marketcap": "19843106816",
       "price": ""
     },
     {
       "rank": 444,
-      "symbol": "LPLA",
-      "name": "LPL Financial",
-      "marketcap": "19431284736",
+      "symbol": "IFF",
+      "name": "International Flavors & Fragrances",
+      "marketcap": "19733338112",
       "price": ""
     },
     {
       "rank": 445,
-      "symbol": "FTAI",
-      "name": "FTAI Aviation",
-      "marketcap": "19407202304",
+      "symbol": "GEN",
+      "name": "Gen Digital",
+      "marketcap": "19471321088",
       "price": ""
     },
     {
       "rank": 446,
-      "symbol": "BBY",
-      "name": "Best Buy",
-      "marketcap": "19308451840",
+      "symbol": "ESS",
+      "name": "Essex Property Trust",
+      "marketcap": "19465453568",
       "price": ""
     },
     {
       "rank": 447,
-      "symbol": "TOST",
-      "name": "Toast",
-      "marketcap": "19295008768",
+      "symbol": "RIVN",
+      "name": "Rivian",
+      "marketcap": "19460577280",
       "price": ""
     },
     {
       "rank": 448,
-      "symbol": "GEN",
-      "name": "Gen Digital",
-      "marketcap": "19275540480",
+      "symbol": "FTV",
+      "name": "Fortive",
+      "marketcap": "19361771520",
       "price": ""
     },
     {
       "rank": 449,
-      "symbol": "FTV",
-      "name": "Fortive",
-      "marketcap": "19162349568",
+      "symbol": "BBY",
+      "name": "Best Buy",
+      "marketcap": "19333492736",
       "price": ""
     },
     {
       "rank": 450,
-      "symbol": "TPL",
-      "name": "Texas Pacific Land Corporation",
-      "marketcap": "19070808064",
+      "symbol": "SSNC",
+      "name": "SS&C Technologies",
+      "marketcap": "19301869568",
       "price": ""
     },
     {
       "rank": 451,
       "symbol": "SNX",
       "name": "TD Synnex",
-      "marketcap": "19019757568",
+      "marketcap": "19292596224",
       "price": ""
     },
     {
       "rank": 452,
-      "symbol": "SSNC",
-      "name": "SS&C Technologies",
-      "marketcap": "18991912960",
+      "symbol": "TPL",
+      "name": "Texas Pacific Land Corporation",
+      "marketcap": "19255662592",
       "price": ""
     },
     {
       "rank": 453,
-      "symbol": "ESS",
-      "name": "Essex Property Trust",
-      "marketcap": "18970019840",
+      "symbol": "KEY",
+      "name": "KeyCorp (KeyBank)",
+      "marketcap": "19187152896",
       "price": ""
     },
     {
       "rank": 454,
-      "symbol": "KEY",
-      "name": "KeyCorp (KeyBank)",
-      "marketcap": "18902038528",
+      "symbol": "TLN",
+      "name": "Talen Energy",
+      "marketcap": "19112753152",
       "price": ""
     },
     {
       "rank": 455,
-      "symbol": "DOW",
-      "name": "Dow",
-      "marketcap": "18806452224",
+      "symbol": "TSCO",
+      "name": "Tractor Supply",
+      "marketcap": "18943496192",
       "price": ""
     },
     {
       "rank": 456,
-      "symbol": "SWKS",
-      "name": "Skyworks Solutions",
-      "marketcap": "18513590272",
+      "symbol": "DOW",
+      "name": "Dow",
+      "marketcap": "18864361472",
       "price": ""
     },
     {
       "rank": 457,
-      "symbol": "TLN",
-      "name": "Talen Energy",
-      "marketcap": "18337052672",
+      "symbol": "MTSI",
+      "name": "MACOM Technology Solutions",
+      "marketcap": "18844434432",
       "price": ""
     },
     {
       "rank": 458,
-      "symbol": "CW",
-      "name": "Curtiss-Wright",
-      "marketcap": "18309148672",
+      "symbol": "FDXF",
+      "name": "FedEx Freight",
+      "marketcap": "18651281408",
       "price": ""
     },
     {
       "rank": 459,
-      "symbol": "LNT",
-      "name": "Alliant Energy",
-      "marketcap": "18251280384",
+      "symbol": "CW",
+      "name": "Curtiss-Wright",
+      "marketcap": "18506469376",
       "price": ""
     },
     {
       "rank": 460,
-      "symbol": "ROL",
-      "name": "Rollins",
-      "marketcap": "18132256768",
+      "symbol": "LNT",
+      "name": "Alliant Energy",
+      "marketcap": "18495078400",
       "price": ""
     },
     {
       "rank": 461,
-      "symbol": "NDSN",
-      "name": "Nordson",
-      "marketcap": "18089308160",
+      "symbol": "ROL",
+      "name": "Rollins",
+      "marketcap": "18486009856",
       "price": ""
     },
     {
       "rank": 462,
-      "symbol": "TSCO",
-      "name": "Tractor Supply",
-      "marketcap": "18056736768",
+      "symbol": "SWKS",
+      "name": "Skyworks Solutions",
+      "marketcap": "18421997568",
       "price": ""
     },
     {
       "rank": 463,
-      "symbol": "FDXF",
-      "name": "FedEx Freight",
-      "marketcap": "18005350400",
+      "symbol": "SMCI",
+      "name": "Supermicro",
+      "marketcap": "18247413760",
       "price": ""
     },
     {
       "rank": 464,
-      "symbol": "MEDP",
-      "name": "Medpace",
-      "marketcap": "17995024384",
+      "symbol": "TPG",
+      "name": "TPG Inc.",
+      "marketcap": "18244179968",
       "price": ""
     },
     {
       "rank": 465,
-      "symbol": "TPG",
-      "name": "TPG Inc.",
-      "marketcap": "17959354368",
+      "symbol": "MEDP",
+      "name": "Medpace",
+      "marketcap": "18206771200",
       "price": ""
     },
     {
       "rank": 466,
       "symbol": "SNA",
       "name": "Snap-on",
-      "marketcap": "17896110080",
+      "marketcap": "18172583936",
       "price": ""
     },
     {
       "rank": 467,
       "symbol": "WMG",
       "name": "Warner Music Group",
-      "marketcap": "17710974976",
+      "marketcap": "18126528512",
       "price": ""
     },
     {
       "rank": 468,
-      "symbol": "CRDO",
-      "name": "Credo Technology",
-      "marketcap": "17644171264",
+      "symbol": "NDSN",
+      "name": "Nordson",
+      "marketcap": "18096791552",
       "price": ""
     },
     {
       "rank": 469,
-      "symbol": "RVTY",
-      "name": "Revvity",
-      "marketcap": "17530634240",
+      "symbol": "CRDO",
+      "name": "Credo Technology",
+      "marketcap": "17803010048",
       "price": ""
     },
     {
       "rank": 470,
-      "symbol": "PFGC",
-      "name": "Performance Food Group",
-      "marketcap": "17515661312",
+      "symbol": "RVTY",
+      "name": "Revvity",
+      "marketcap": "17700325376",
       "price": ""
     },
     {
       "rank": 471,
-      "symbol": "WES",
-      "name": "Western Midstream",
-      "marketcap": "17342889984",
+      "symbol": "PFGC",
+      "name": "Performance Food Group",
+      "marketcap": "17566152704",
       "price": ""
     },
     {
       "rank": 472,
-      "symbol": "BBIO",
-      "name": "BridgeBio Pharma",
-      "marketcap": "17294413824",
+      "symbol": "WES",
+      "name": "Western Midstream",
+      "marketcap": "17504047104",
       "price": ""
     },
     {
       "rank": 473,
       "symbol": "PAA",
       "name": "Plains All American Pipeline",
-      "marketcap": "17259513856",
+      "marketcap": "17436497920",
       "price": ""
     },
     {
       "rank": 474,
-      "symbol": "PR",
-      "name": "Permian Resources",
-      "marketcap": "17185490944",
+      "symbol": "BBIO",
+      "name": "BridgeBio Pharma",
+      "marketcap": "17424928768",
       "price": ""
     },
     {
       "rank": 475,
-      "symbol": "SMCI",
-      "name": "Supermicro",
-      "marketcap": "17126727680",
+      "symbol": "PR",
+      "name": "Permian Resources",
+      "marketcap": "17353238528",
       "price": ""
     },
     {
       "rank": 476,
-      "symbol": "AKAM",
-      "name": "Akamai",
-      "marketcap": "17102695424",
+      "symbol": "SOFI",
+      "name": "SoFi",
+      "marketcap": "17339146240",
       "price": ""
     },
     {
       "rank": 477,
-      "symbol": "LDOS",
-      "name": "Leidos",
-      "marketcap": "17037779968",
+      "symbol": "CRL",
+      "name": "Charles River Laboratories",
+      "marketcap": "17263706112",
       "price": ""
     },
     {
       "rank": 478,
-      "symbol": "IEX",
-      "name": "IDEX",
-      "marketcap": "16942622720",
+      "symbol": "RBC",
+      "name": "RBC Bearings",
+      "marketcap": "17156311040",
       "price": ""
     },
     {
       "rank": 479,
-      "symbol": "H",
-      "name": "Hyatt Hotels",
-      "marketcap": "16905474048",
+      "symbol": "QNT",
+      "name": "Quantinuum Inc.",
+      "marketcap": "17150586880",
       "price": ""
     },
     {
       "rank": 480,
-      "symbol": "BG",
-      "name": "Bunge Global SA",
-      "marketcap": "16881626112",
+      "symbol": "J",
+      "name": "Jacobs Engineering",
+      "marketcap": "17118162944",
       "price": ""
     },
     {
       "rank": 481,
-      "symbol": "QNT",
-      "name": "Quantinuum Inc.",
-      "marketcap": "16866620416",
+      "symbol": "AKAM",
+      "name": "Akamai",
+      "marketcap": "17104136192",
       "price": ""
     },
     {
       "rank": 482,
       "symbol": "CHRW",
       "name": "C. H. Robinson",
-      "marketcap": "16862550016",
+      "marketcap": "17088729088",
       "price": ""
     },
     {
       "rank": 483,
-      "symbol": "J",
-      "name": "Jacobs Engineering",
-      "marketcap": "16849041408",
+      "symbol": "LDOS",
+      "name": "Leidos",
+      "marketcap": "17034120192",
       "price": ""
     },
     {
       "rank": 484,
-      "symbol": "SOFI",
-      "name": "SoFi",
-      "marketcap": "16845967360",
+      "symbol": "IEX",
+      "name": "IDEX",
+      "marketcap": "16998447104",
       "price": ""
     },
     {
       "rank": 485,
-      "symbol": "RBC",
-      "name": "RBC Bearings",
-      "marketcap": "16815313920",
+      "symbol": "BG",
+      "name": "Bunge Global SA",
+      "marketcap": "16872017920",
       "price": ""
     },
     {
       "rank": 486,
-      "symbol": "HST",
-      "name": "Host Hotels & Resorts",
-      "marketcap": "16738746368",
+      "symbol": "BALL",
+      "name": "Ball Corporation",
+      "marketcap": "16861685760",
       "price": ""
     },
     {
       "rank": 487,
-      "symbol": "CRL",
-      "name": "Charles River Laboratories",
-      "marketcap": "16693487616",
+      "symbol": "H",
+      "name": "Hyatt Hotels",
+      "marketcap": "16786868224",
       "price": ""
     },
     {
       "rank": 488,
-      "symbol": "BALL",
-      "name": "Ball Corporation",
-      "marketcap": "16481659904",
+      "symbol": "NTSK",
+      "name": "Netskope",
+      "marketcap": "16667312128",
       "price": ""
     },
     {
       "rank": 489,
-      "symbol": "EXEL",
-      "name": "Exelixis",
-      "marketcap": "16419493888",
+      "symbol": "HST",
+      "name": "Host Hotels & Resorts",
+      "marketcap": "16662345728",
       "price": ""
     },
     {
       "rank": 490,
       "symbol": "NBIX",
       "name": "Neurocrine Biosciences",
-      "marketcap": "16381223936",
+      "marketcap": "16642368512",
       "price": ""
     },
     {
       "rank": 491,
-      "symbol": "FSLR",
-      "name": "First Solar",
-      "marketcap": "16374754304",
+      "symbol": "KIM",
+      "name": "Kimco Realty",
+      "marketcap": "16638795776",
       "price": ""
     },
     {
       "rank": 492,
-      "symbol": "KIM",
-      "name": "Kimco Realty",
-      "marketcap": "16326486016",
+      "symbol": "GIS",
+      "name": "General Mills",
+      "marketcap": "16544151552",
       "price": ""
     },
     {
       "rank": 493,
-      "symbol": "MAIR",
-      "name": "Madison Air Solutions",
-      "marketcap": "16287335424",
+      "symbol": "GKOS",
+      "name": "Glaukos",
+      "marketcap": "16528950272",
       "price": ""
     },
     {
       "rank": 494,
-      "symbol": "GKOS",
-      "name": "Glaukos",
-      "marketcap": "16276771840",
+      "symbol": "EXEL",
+      "name": "Exelixis",
+      "marketcap": "16487816192",
       "price": ""
     },
     {
       "rank": 495,
-      "symbol": "JLL",
-      "name": "Jones Lang LaSalle",
-      "marketcap": "16238998528",
+      "symbol": "GPC",
+      "name": "Genuine Parts Company",
+      "marketcap": "16476209152",
       "price": ""
     },
     {
       "rank": 496,
-      "symbol": "TYL",
-      "name": "Tyler Technologies",
-      "marketcap": "16238187520",
+      "symbol": "ULS",
+      "name": "UL Solutions",
+      "marketcap": "16378366976",
       "price": ""
     },
     {
       "rank": 497,
-      "symbol": "GIS",
-      "name": "General Mills",
-      "marketcap": "16217868288",
+      "symbol": "INVH",
+      "name": "Invitation Homes",
+      "marketcap": "16361552896",
       "price": ""
     },
     {
       "rank": 498,
-      "symbol": "ULS",
-      "name": "UL Solutions",
-      "marketcap": "16206748672",
+      "symbol": "CRS",
+      "name": "Carpenter Technology",
+      "marketcap": "16313268224",
       "price": ""
     },
     {
       "rank": 499,
-      "symbol": "NTSK",
-      "name": "Netskope",
-      "marketcap": "16200744960",
+      "symbol": "NWS",
+      "name": "News Corp",
+      "marketcap": "16293431296",
       "price": ""
     },
     {
       "rank": 500,
-      "symbol": "CF",
-      "name": "CF Industries",
-      "marketcap": "16130836480",
+      "symbol": "RGA",
+      "name": "Reinsurance Group of America",
+      "marketcap": "16282214400",
       "price": ""
     }
   ],
   "rising_stocks": [
     {
-      "symbol": "RBRK",
-      "name": "Rubrik",
-      "current_rank": 334,
-      "rank_change_total": 46,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 380
-        },
-        {
-          "date": "12.20",
-          "rank": 351
-        },
-        {
-          "date": "12.23",
-          "rank": 334
-        }
-      ]
-    },
-    {
-      "symbol": "RDDT",
-      "name": "Reddit",
-      "current_rank": 409,
-      "rank_change_total": 32,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 441
-        },
-        {
-          "date": "12.20",
-          "rank": 422
-        },
-        {
-          "date": "12.23",
-          "rank": 409
-        }
-      ]
-    },
-    {
-      "symbol": "HPQ",
-      "name": "HP",
-      "current_rank": 345,
-      "rank_change_total": 26,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 371
-        },
-        {
-          "date": "12.20",
-          "rank": 360
-        },
-        {
-          "date": "12.23",
-          "rank": 345
-        }
-      ]
-    },
-    {
       "symbol": "MSTR",
       "name": "Strategy \n (MicroStrategy)",
-      "current_rank": 361,
-      "rank_change_total": 25,
+      "current_rank": 344,
+      "rank_change_total": 30,
       "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 386
-        },
         {
           "date": "12.20",
           "rank": 374
@@ -3582,59 +3518,39 @@
         {
           "date": "12.23",
           "rank": 361
+        },
+        {
+          "date": "12.26",
+          "rank": 344
         }
       ]
     },
     {
-      "symbol": "RIVN",
-      "name": "Rivian",
-      "current_rank": 443,
-      "rank_change_total": 25,
+      "symbol": "HPQ",
+      "name": "HP",
+      "current_rank": 340,
+      "rank_change_total": 20,
       "rank_history": [
         {
-          "date": "12.17",
-          "rank": 468
-        },
-        {
           "date": "12.20",
-          "rank": 456
+          "rank": 360
         },
         {
           "date": "12.23",
-          "rank": 443
-        }
-      ]
-    },
-    {
-      "symbol": "TLN",
-      "name": "Talen Energy",
-      "current_rank": 457,
-      "rank_change_total": 25,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 482
+          "rank": 345
         },
         {
-          "date": "12.20",
-          "rank": 465
-        },
-        {
-          "date": "12.23",
-          "rank": 457
+          "date": "12.26",
+          "rank": 340
         }
       ]
     },
     {
       "symbol": "U",
       "name": "Unity Software",
-      "current_rank": 397,
-      "rank_change_total": 24,
+      "current_rank": 391,
+      "rank_change_total": 15,
       "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 421
-        },
         {
           "date": "12.20",
           "rank": 406
@@ -3642,59 +3558,39 @@
         {
           "date": "12.23",
           "rank": 397
+        },
+        {
+          "date": "12.26",
+          "rank": 391
         }
       ]
     },
     {
-      "symbol": "VST",
-      "name": "Vistra",
-      "current_rank": 230,
-      "rank_change_total": 23,
+      "symbol": "GM",
+      "name": "General Motors",
+      "current_rank": 158,
+      "rank_change_total": 14,
       "rank_history": [
         {
-          "date": "12.17",
-          "rank": 253
-        },
-        {
           "date": "12.20",
-          "rank": 235
+          "rank": 172
         },
         {
           "date": "12.23",
-          "rank": 230
-        }
-      ]
-    },
-    {
-      "symbol": "NTAP",
-      "name": "NetApp",
-      "current_rank": 281,
-      "rank_change_total": 18,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 299
+          "rank": 162
         },
         {
-          "date": "12.20",
-          "rank": 287
-        },
-        {
-          "date": "12.23",
-          "rank": 281
+          "date": "12.26",
+          "rank": 158
         }
       ]
     },
     {
       "symbol": "COIN",
       "name": "Coinbase",
-      "current_rank": 374,
-      "rank_change_total": 18,
+      "current_rank": 365,
+      "rank_change_total": 14,
       "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 392
-        },
         {
           "date": "12.20",
           "rank": 379
@@ -3702,899 +3598,39 @@
         {
           "date": "12.23",
           "rank": 374
+        },
+        {
+          "date": "12.26",
+          "rank": 365
         }
       ]
     },
     {
-      "symbol": "BKR",
-      "name": "Baker Hughes",
-      "current_rank": 240,
-      "rank_change_total": 17,
+      "symbol": "PFG",
+      "name": "Principal Financial Group",
+      "current_rank": 420,
+      "rank_change_total": 13,
       "rank_history": [
         {
-          "date": "12.17",
-          "rank": 257
-        },
-        {
           "date": "12.20",
-          "rank": 241
+          "rank": 433
         },
         {
           "date": "12.23",
-          "rank": 240
-        }
-      ]
-    },
-    {
-      "symbol": "P",
-      "name": "Everpure",
-      "current_rank": 252,
-      "rank_change_total": 17,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 269
-        },
-        {
-          "date": "12.20",
-          "rank": 254
-        },
-        {
-          "date": "12.23",
-          "rank": 252
-        }
-      ]
-    },
-    {
-      "symbol": "MDB",
-      "name": "MongoDB",
-      "current_rank": 399,
-      "rank_change_total": 17,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 416
-        },
-        {
-          "date": "12.20",
-          "rank": 408
-        },
-        {
-          "date": "12.23",
-          "rank": 399
-        }
-      ]
-    },
-    {
-      "symbol": "MRNA",
-      "name": "Moderna",
-      "current_rank": 116,
-      "rank_change_total": 16,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 132
-        },
-        {
-          "date": "12.20",
-          "rank": 122
-        },
-        {
-          "date": "12.23",
-          "rank": 116
-        }
-      ]
-    },
-    {
-      "symbol": "HOOD",
-      "name": "Robinhood",
-      "current_rank": 183,
-      "rank_change_total": 16,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 199
-        },
-        {
-          "date": "12.20",
-          "rank": 185
-        },
-        {
-          "date": "12.23",
-          "rank": 183
-        }
-      ]
-    },
-    {
-      "symbol": "OKTA",
-      "name": "Okta",
-      "current_rank": 277,
-      "rank_change_total": 14,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 291
-        },
-        {
-          "date": "12.20",
-          "rank": 280
-        },
-        {
-          "date": "12.23",
-          "rank": 277
-        }
-      ]
-    },
-    {
-      "symbol": "MCHP",
-      "name": "Microchip Technology",
-      "current_rank": 296,
-      "rank_change_total": 14,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 310
-        },
-        {
-          "date": "12.20",
-          "rank": 302
-        },
-        {
-          "date": "12.23",
-          "rank": 296
-        }
-      ]
-    },
-    {
-      "symbol": "HAL",
-      "name": "Halliburton",
-      "current_rank": 380,
-      "rank_change_total": 14,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 394
-        },
-        {
-          "date": "12.20",
-          "rank": 383
-        },
-        {
-          "date": "12.23",
-          "rank": 380
-        }
-      ]
-    },
-    {
-      "symbol": "TPG",
-      "name": "TPG Inc.",
-      "current_rank": 465,
-      "rank_change_total": 14,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 479
-        },
-        {
-          "date": "12.20",
-          "rank": 467
-        },
-        {
-          "date": "12.23",
-          "rank": 465
-        }
-      ]
-    },
-    {
-      "symbol": "DVN",
-      "name": "Devon Energy",
-      "current_rank": 234,
-      "rank_change_total": 12,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 246
-        },
-        {
-          "date": "12.20",
-          "rank": 244
-        },
-        {
-          "date": "12.23",
-          "rank": 234
-        }
-      ]
-    },
-    {
-      "symbol": "SKYD",
-      "name": "Skydance",
-      "current_rank": 264,
-      "rank_change_total": 12,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 276
-        },
-        {
-          "date": "12.20",
-          "rank": 268
-        },
-        {
-          "date": "12.23",
-          "rank": 264
-        }
-      ]
-    },
-    {
-      "symbol": "CEG",
-      "name": "Constellation Energy",
-      "current_rank": 122,
-      "rank_change_total": 11,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 133
-        },
-        {
-          "date": "12.20",
-          "rank": 123
-        },
-        {
-          "date": "12.23",
-          "rank": 122
-        }
-      ]
-    },
-    {
-      "symbol": "SLB",
-      "name": "SLB (Schlumberger)",
-      "current_rank": 180,
-      "rank_change_total": 10,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 190
-        },
-        {
-          "date": "12.20",
-          "rank": 184
-        },
-        {
-          "date": "12.23",
-          "rank": 180
-        }
-      ]
-    },
-    {
-      "symbol": "RBLX",
-      "name": "Roblox",
-      "current_rank": 216,
-      "rank_change_total": 10,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 226
-        },
-        {
-          "date": "12.20",
-          "rank": 222
-        },
-        {
-          "date": "12.23",
-          "rank": 216
-        }
-      ]
-    },
-    {
-      "symbol": "OXY",
-      "name": "Occidental Petroleum",
-      "current_rank": 219,
-      "rank_change_total": 10,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 229
-        },
-        {
-          "date": "12.20",
-          "rank": 227
-        },
-        {
-          "date": "12.23",
-          "rank": 219
-        }
-      ]
-    },
-    {
-      "symbol": "UI",
-      "name": "Ubiquiti",
-      "current_rank": 229,
-      "rank_change_total": 10,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 239
-        },
-        {
-          "date": "12.20",
-          "rank": 232
-        },
-        {
-          "date": "12.23",
-          "rank": 229
-        }
-      ]
-    },
-    {
-      "symbol": "THC",
-      "name": "Tenet Healthcare",
-      "current_rank": 383,
-      "rank_change_total": 10,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 393
-        },
-        {
-          "date": "12.20",
-          "rank": 391
-        },
-        {
-          "date": "12.23",
-          "rank": 383
-        }
-      ]
-    },
-    {
-      "symbol": "XYL",
-      "name": "Xylem",
-      "current_rank": 407,
-      "rank_change_total": 10,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 417
-        },
-        {
-          "date": "12.20",
-          "rank": 411
-        },
-        {
-          "date": "12.23",
-          "rank": 407
-        }
-      ]
-    },
-    {
-      "symbol": "KKR",
-      "name": "KKR & Co.",
-      "current_rank": 140,
-      "rank_change_total": 9,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 149
-        },
-        {
-          "date": "12.20",
-          "rank": 144
-        },
-        {
-          "date": "12.23",
-          "rank": 140
-        }
-      ]
-    },
-    {
-      "symbol": "ELV",
-      "name": "Elevance Health",
-      "current_rank": 146,
-      "rank_change_total": 9,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 155
-        },
-        {
-          "date": "12.20",
-          "rank": 150
-        },
-        {
-          "date": "12.23",
-          "rank": 146
-        }
-      ]
-    },
-    {
-      "symbol": "NUE",
-      "name": "Nucor",
-      "current_rank": 200,
-      "rank_change_total": 9,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 209
-        },
-        {
-          "date": "12.20",
-          "rank": 201
-        },
-        {
-          "date": "12.23",
-          "rank": 200
-        }
-      ]
-    },
-    {
-      "symbol": "OKE",
-      "name": "Oneok",
-      "current_rank": 204,
-      "rank_change_total": 9,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 213
-        },
-        {
-          "date": "12.20",
-          "rank": 207
-        },
-        {
-          "date": "12.23",
-          "rank": 204
-        }
-      ]
-    },
-    {
-      "symbol": "F",
-      "name": "Ford",
-      "current_rank": 231,
-      "rank_change_total": 9,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 240
-        },
-        {
-          "date": "12.20",
-          "rank": 239
-        },
-        {
-          "date": "12.23",
-          "rank": 231
-        }
-      ]
-    },
-    {
-      "symbol": "TTWO",
-      "name": "Take-Two Interactive",
-      "current_rank": 276,
-      "rank_change_total": 9,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 285
-        },
-        {
-          "date": "12.20",
-          "rank": 279
-        },
-        {
-          "date": "12.23",
-          "rank": 276
-        }
-      ]
-    },
-    {
-      "symbol": "CNC",
-      "name": "Centene",
-      "current_rank": 316,
-      "rank_change_total": 9,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 325
-        },
-        {
-          "date": "12.20",
-          "rank": 321
-        },
-        {
-          "date": "12.23",
-          "rank": 316
-        }
-      ]
-    },
-    {
-      "symbol": "EQT",
-      "name": "EQT Corporation",
-      "current_rank": 326,
-      "rank_change_total": 8,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 334
-        },
-        {
-          "date": "12.20",
-          "rank": 333
-        },
-        {
-          "date": "12.23",
-          "rank": 326
-        }
-      ]
-    },
-    {
-      "symbol": "CHRW",
-      "name": "C. H. Robinson",
-      "current_rank": 482,
-      "rank_change_total": 8,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 490
-        },
-        {
-          "date": "12.20",
-          "rank": 487
-        },
-        {
-          "date": "12.23",
-          "rank": 482
-        }
-      ]
-    },
-    {
-      "symbol": "FTNT",
-      "name": "Fortinet",
-      "current_rank": 80,
-      "rank_change_total": 7,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 87
-        },
-        {
-          "date": "12.20",
-          "rank": 81
-        },
-        {
-          "date": "12.23",
-          "rank": 80
-        }
-      ]
-    },
-    {
-      "symbol": "VLO",
-      "name": "Valero Energy",
-      "current_rank": 114,
-      "rank_change_total": 7,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 121
-        },
-        {
-          "date": "12.20",
-          "rank": 115
-        },
-        {
-          "date": "12.23",
-          "rank": 114
-        }
-      ]
-    },
-    {
-      "symbol": "EOG",
-      "name": "EOG Resources",
-      "current_rank": 160,
-      "rank_change_total": 7,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 167
-        },
-        {
-          "date": "12.20",
-          "rank": 166
-        },
-        {
-          "date": "12.23",
-          "rank": 160
-        }
-      ]
-    },
-    {
-      "symbol": "KMI",
-      "name": "Kinder Morgan",
-      "current_rank": 164,
-      "rank_change_total": 7,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 171
-        },
-        {
-          "date": "12.20",
-          "rank": 169
-        },
-        {
-          "date": "12.23",
-          "rank": 164
-        }
-      ]
-    },
-    {
-      "symbol": "CW",
-      "name": "Curtiss-Wright",
-      "current_rank": 458,
-      "rank_change_total": 7,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 465
-        },
-        {
-          "date": "12.20",
-          "rank": 464
-        },
-        {
-          "date": "12.23",
-          "rank": 458
-        }
-      ]
-    },
-    {
-      "symbol": "LDOS",
-      "name": "Leidos",
-      "current_rank": 477,
-      "rank_change_total": 7,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 484
-        },
-        {
-          "date": "12.20",
-          "rank": 480
-        },
-        {
-          "date": "12.23",
-          "rank": 477
-        }
-      ]
-    },
-    {
-      "symbol": "BA",
-      "name": "Boeing",
-      "current_rank": 89,
-      "rank_change_total": 6,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 95
-        },
-        {
-          "date": "12.20",
-          "rank": 92
-        },
-        {
-          "date": "12.23",
-          "rank": 89
-        }
-      ]
-    },
-    {
-      "symbol": "LHX",
-      "name": "L3Harris Technologies",
-      "current_rank": 225,
-      "rank_change_total": 6,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 231
-        },
-        {
-          "date": "12.20",
-          "rank": 230
-        },
-        {
-          "date": "12.23",
-          "rank": 225
-        }
-      ]
-    },
-    {
-      "symbol": "GPN",
-      "name": "Global Payments",
-      "current_rank": 391,
-      "rank_change_total": 6,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 397
-        },
-        {
-          "date": "12.20",
-          "rank": 394
-        },
-        {
-          "date": "12.23",
-          "rank": 391
-        }
-      ]
-    },
-    {
-      "symbol": "JBHT",
-      "name": "J. B. Hunt",
-      "current_rank": 423,
-      "rank_change_total": 6,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 429
-        },
-        {
-          "date": "12.20",
-          "rank": 425
-        },
-        {
-          "date": "12.23",
-          "rank": 423
-        }
-      ]
-    },
-    {
-      "symbol": "GEN",
-      "name": "Gen Digital",
-      "current_rank": 448,
-      "rank_change_total": 6,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 454
-        },
-        {
-          "date": "12.20",
-          "rank": 452
-        },
-        {
-          "date": "12.23",
-          "rank": 448
-        }
-      ]
-    },
-    {
-      "symbol": "TMUS",
-      "name": "T-Mobile US",
-      "current_rank": 64,
-      "rank_change_total": 5,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 69
-        },
-        {
-          "date": "12.20",
-          "rank": 66
-        },
-        {
-          "date": "12.23",
-          "rank": 64
-        }
-      ]
-    },
-    {
-      "symbol": "GD",
-      "name": "General Dynamics",
-      "current_rank": 112,
-      "rank_change_total": 5,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 117
-        },
-        {
-          "date": "12.20",
-          "rank": 116
-        },
-        {
-          "date": "12.23",
-          "rank": 112
-        }
-      ]
-    },
-    {
-      "symbol": "MPC",
-      "name": "Marathon Petroleum",
-      "current_rank": 117,
-      "rank_change_total": 5,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 122
-        },
-        {
-          "date": "12.20",
-          "rank": 120
-        },
-        {
-          "date": "12.23",
-          "rank": 117
-        }
-      ]
-    },
-    {
-      "symbol": "PNC",
-      "name": "PNC Financial Services",
-      "current_rank": 153,
-      "rank_change_total": 5,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 158
-        },
-        {
-          "date": "12.20",
-          "rank": 155
-        },
-        {
-          "date": "12.23",
-          "rank": 153
-        }
-      ]
-    },
-    {
-      "symbol": "TRGP",
-      "name": "Targa Resources",
-      "current_rank": 184,
-      "rank_change_total": 5,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 189
-        },
-        {
-          "date": "12.20",
-          "rank": 187
-        },
-        {
-          "date": "12.23",
-          "rank": 184
-        }
-      ]
-    },
-    {
-      "symbol": "ALL",
-      "name": "Allstate",
-      "current_rank": 190,
-      "rank_change_total": 5,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 195
-        },
-        {
-          "date": "12.20",
-          "rank": 191
+          "rank": 424
         },
         {
-          "date": "12.23",
-          "rank": 190
+          "date": "12.26",
+          "rank": 420
         }
       ]
     },
     {
       "symbol": "FANG",
       "name": "Diamondback Energy",
-      "current_rank": 237,
-      "rank_change_total": 5,
+      "current_rank": 226,
+      "rank_change_total": 12,
       "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 242
-        },
         {
           "date": "12.20",
           "rank": 238
@@ -4602,159 +3638,139 @@
         {
           "date": "12.23",
           "rank": 237
+        },
+        {
+          "date": "12.26",
+          "rank": 226
         }
       ]
     },
     {
-      "symbol": "XYZ",
-      "name": "Block",
-      "current_rank": 254,
-      "rank_change_total": 5,
+      "symbol": "TLN",
+      "name": "Talen Energy",
+      "current_rank": 454,
+      "rank_change_total": 11,
       "rank_history": [
         {
-          "date": "12.17",
-          "rank": 259
-        },
-        {
           "date": "12.20",
-          "rank": 255
+          "rank": 465
         },
         {
           "date": "12.23",
-          "rank": 254
-        }
-      ]
-    },
-    {
-      "symbol": "TPL",
-      "name": "Texas Pacific Land Corporation",
-      "current_rank": 450,
-      "rank_change_total": 5,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 455
+          "rank": 457
         },
         {
-          "date": "12.20",
+          "date": "12.26",
           "rank": 454
-        },
-        {
-          "date": "12.23",
-          "rank": 450
         }
       ]
     },
     {
-      "symbol": "NET",
-      "name": "Cloudflare",
-      "current_rank": 84,
-      "rank_change_total": 4,
+      "symbol": "CRL",
+      "name": "Charles River Laboratories",
+      "current_rank": 477,
+      "rank_change_total": 11,
       "rank_history": [
         {
-          "date": "12.17",
-          "rank": 88
-        },
-        {
           "date": "12.20",
-          "rank": 85
+          "rank": 488
         },
         {
           "date": "12.23",
-          "rank": 84
+          "rank": 487
+        },
+        {
+          "date": "12.26",
+          "rank": 477
         }
       ]
     },
     {
-      "symbol": "EPD",
-      "name": "Enterprise Products",
-      "current_rank": 150,
-      "rank_change_total": 4,
+      "symbol": "NTAP",
+      "name": "NetApp",
+      "current_rank": 277,
+      "rank_change_total": 10,
       "rank_history": [
         {
-          "date": "12.17",
-          "rank": 154
-        },
-        {
           "date": "12.20",
-          "rank": 153
+          "rank": 287
         },
         {
           "date": "12.23",
-          "rank": 150
+          "rank": 281
+        },
+        {
+          "date": "12.26",
+          "rank": 277
         }
       ]
     },
     {
-      "symbol": "CI",
-      "name": "The Cigna Group",
-      "current_rank": 177,
-      "rank_change_total": 4,
+      "symbol": "RVMD",
+      "name": "Revolution Medicines",
+      "current_rank": 282,
+      "rank_change_total": 10,
       "rank_history": [
         {
-          "date": "12.17",
-          "rank": 181
-        },
-        {
           "date": "12.20",
-          "rank": 180
-        },
-        {
-          "date": "12.23",
-          "rank": 177
-        }
-      ]
-    },
-    {
-      "symbol": "PRU",
-      "name": "Prudential Financial",
-      "current_rank": 292,
-      "rank_change_total": 4,
-      "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 296
-        },
-        {
-          "date": "12.20",
-          "rank": 295
-        },
-        {
-          "date": "12.23",
           "rank": 292
+        },
+        {
+          "date": "12.23",
+          "rank": 289
+        },
+        {
+          "date": "12.26",
+          "rank": 282
         }
       ]
     },
     {
-      "symbol": "FISV",
-      "name": "Fiserv",
-      "current_rank": 368,
-      "rank_change_total": 4,
+      "symbol": "RBLX",
+      "name": "Roblox",
+      "current_rank": 213,
+      "rank_change_total": 9,
       "rank_history": [
         {
-          "date": "12.17",
-          "rank": 372
-        },
-        {
           "date": "12.20",
-          "rank": 370
+          "rank": 222
         },
         {
           "date": "12.23",
-          "rank": 368
+          "rank": 216
+        },
+        {
+          "date": "12.26",
+          "rank": 213
+        }
+      ]
+    },
+    {
+      "symbol": "TPR",
+      "name": "Tapestry",
+      "current_rank": 380,
+      "rank_change_total": 9,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 389
+        },
+        {
+          "date": "12.23",
+          "rank": 385
+        },
+        {
+          "date": "12.26",
+          "rank": 380
         }
       ]
     },
     {
       "symbol": "TOST",
       "name": "Toast",
-      "current_rank": 447,
-      "rank_change_total": 4,
+      "current_rank": 439,
+      "rank_change_total": 9,
       "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 451
-        },
         {
           "date": "12.20",
           "rank": 448
@@ -4762,119 +3778,539 @@
         {
           "date": "12.23",
           "rank": 447
+        },
+        {
+          "date": "12.26",
+          "rank": 439
         }
       ]
     },
     {
-      "symbol": "APH",
-      "name": "Amphenol",
-      "current_rank": 58,
-      "rank_change_total": 3,
+      "symbol": "ESS",
+      "name": "Essex Property Trust",
+      "current_rank": 446,
+      "rank_change_total": 9,
       "rank_history": [
         {
-          "date": "12.17",
-          "rank": 61
-        },
-        {
           "date": "12.20",
-          "rank": 59
+          "rank": 455
         },
         {
           "date": "12.23",
-          "rank": 58
+          "rank": 453
+        },
+        {
+          "date": "12.26",
+          "rank": 446
         }
       ]
     },
     {
-      "symbol": "SCCO",
-      "name": "Southern Copper",
-      "current_rank": 96,
-      "rank_change_total": 3,
+      "symbol": "P",
+      "name": "Everpure",
+      "current_rank": 246,
+      "rank_change_total": 8,
       "rank_history": [
         {
-          "date": "12.17",
-          "rank": 99
-        },
-        {
           "date": "12.20",
-          "rank": 97
+          "rank": 254
         },
         {
           "date": "12.23",
-          "rank": 96
+          "rank": 252
+        },
+        {
+          "date": "12.26",
+          "rank": 246
         }
       ]
     },
     {
-      "symbol": "WMB",
-      "name": "Williams Companies",
-      "current_rank": 134,
-      "rank_change_total": 3,
+      "symbol": "IQV",
+      "name": "IQVIA",
+      "current_rank": 251,
+      "rank_change_total": 8,
       "rank_history": [
         {
-          "date": "12.17",
-          "rank": 137
-        },
-        {
           "date": "12.20",
-          "rank": 135
+          "rank": 259
         },
         {
           "date": "12.23",
-          "rank": 134
+          "rank": 256
+        },
+        {
+          "date": "12.26",
+          "rank": 251
         }
       ]
     },
     {
-      "symbol": "FCX",
-      "name": "Freeport-McMoRan",
+      "symbol": "XYL",
+      "name": "Xylem",
+      "current_rank": 403,
+      "rank_change_total": 8,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 411
+        },
+        {
+          "date": "12.23",
+          "rank": 407
+        },
+        {
+          "date": "12.26",
+          "rank": 403
+        }
+      ]
+    },
+    {
+      "symbol": "RBC",
+      "name": "RBC Bearings",
+      "current_rank": 478,
+      "rank_change_total": 8,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 486
+        },
+        {
+          "date": "12.23",
+          "rank": 485
+        },
+        {
+          "date": "12.26",
+          "rank": 478
+        }
+      ]
+    },
+    {
+      "symbol": "NSC",
+      "name": "Norfolk Southern",
       "current_rank": 166,
-      "rank_change_total": 3,
+      "rank_change_total": 7,
       "rank_history": [
         {
-          "date": "12.17",
-          "rank": 169
-        },
-        {
           "date": "12.20",
-          "rank": 168
+          "rank": 173
         },
         {
           "date": "12.23",
+          "rank": 167
+        },
+        {
+          "date": "12.26",
           "rank": 166
         }
       ]
     },
     {
-      "symbol": "HON",
-      "name": "Honeywell",
-      "current_rank": 169,
-      "rank_change_total": 3,
+      "symbol": "VMRK",
+      "name": "Vivmark Residential",
+      "current_rank": 218,
+      "rank_change_total": 7,
       "rank_history": [
         {
-          "date": "12.17",
-          "rank": 172
-        },
-        {
           "date": "12.20",
-          "rank": 170
+          "rank": 225
         },
         {
           "date": "12.23",
+          "rank": 222
+        },
+        {
+          "date": "12.26",
+          "rank": 218
+        }
+      ]
+    },
+    {
+      "symbol": "HUBB",
+      "name": "Hubbell",
+      "current_rank": 393,
+      "rank_change_total": 7,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 400
+        },
+        {
+          "date": "12.23",
+          "rank": 398
+        },
+        {
+          "date": "12.26",
+          "rank": 393
+        }
+      ]
+    },
+    {
+      "symbol": "WWD",
+      "name": "Woodward",
+      "current_rank": 411,
+      "rank_change_total": 7,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 418
+        },
+        {
+          "date": "12.23",
+          "rank": 413
+        },
+        {
+          "date": "12.26",
+          "rank": 411
+        }
+      ]
+    },
+    {
+      "symbol": "GEN",
+      "name": "Gen Digital",
+      "current_rank": 445,
+      "rank_change_total": 7,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 452
+        },
+        {
+          "date": "12.23",
+          "rank": 448
+        },
+        {
+          "date": "12.26",
+          "rank": 445
+        }
+      ]
+    },
+    {
+      "symbol": "BALL",
+      "name": "Ball Corporation",
+      "current_rank": 486,
+      "rank_change_total": 7,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 493
+        },
+        {
+          "date": "12.23",
+          "rank": 488
+        },
+        {
+          "date": "12.26",
+          "rank": 486
+        }
+      ]
+    },
+    {
+      "symbol": "NFLX",
+      "name": "Netflix",
+      "current_rank": 41,
+      "rank_change_total": 6,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 47
+        },
+        {
+          "date": "12.23",
+          "rank": 45
+        },
+        {
+          "date": "12.26",
+          "rank": 41
+        }
+      ]
+    },
+    {
+      "symbol": "ELV",
+      "name": "Elevance Health",
+      "current_rank": 144,
+      "rank_change_total": 6,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 150
+        },
+        {
+          "date": "12.23",
+          "rank": 146
+        },
+        {
+          "date": "12.26",
+          "rank": 144
+        }
+      ]
+    },
+    {
+      "symbol": "KMI",
+      "name": "Kinder Morgan",
+      "current_rank": 163,
+      "rank_change_total": 6,
+      "rank_history": [
+        {
+          "date": "12.20",
           "rank": 169
+        },
+        {
+          "date": "12.23",
+          "rank": 164
+        },
+        {
+          "date": "12.26",
+          "rank": 163
+        }
+      ]
+    },
+    {
+      "symbol": "CMI",
+      "name": "Cummins",
+      "current_rank": 197,
+      "rank_change_total": 6,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 203
+        },
+        {
+          "date": "12.23",
+          "rank": 198
+        },
+        {
+          "date": "12.26",
+          "rank": 197
+        }
+      ]
+    },
+    {
+      "symbol": "CBRE",
+      "name": "CBRE Group",
+      "current_rank": 278,
+      "rank_change_total": 6,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 284
+        },
+        {
+          "date": "12.23",
+          "rank": 280
+        },
+        {
+          "date": "12.26",
+          "rank": 278
+        }
+      ]
+    },
+    {
+      "symbol": "MLM",
+      "name": "Martin Marietta Materials",
+      "current_rank": 279,
+      "rank_change_total": 6,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 285
+        },
+        {
+          "date": "12.23",
+          "rank": 282
+        },
+        {
+          "date": "12.26",
+          "rank": 279
+        }
+      ]
+    },
+    {
+      "symbol": "CCI",
+      "name": "Crown Castle",
+      "current_rank": 285,
+      "rank_change_total": 6,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 291
+        },
+        {
+          "date": "12.23",
+          "rank": 286
+        },
+        {
+          "date": "12.26",
+          "rank": 285
+        }
+      ]
+    },
+    {
+      "symbol": "PRU",
+      "name": "Prudential Financial",
+      "current_rank": 289,
+      "rank_change_total": 6,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 295
+        },
+        {
+          "date": "12.23",
+          "rank": 292
+        },
+        {
+          "date": "12.26",
+          "rank": 289
+        }
+      ]
+    },
+    {
+      "symbol": "VRSN",
+      "name": "VeriSign",
+      "current_rank": 324,
+      "rank_change_total": 6,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 330
+        },
+        {
+          "date": "12.23",
+          "rank": 325
+        },
+        {
+          "date": "12.26",
+          "rank": 324
+        }
+      ]
+    },
+    {
+      "symbol": "FISV",
+      "name": "Fiserv",
+      "current_rank": 364,
+      "rank_change_total": 6,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 370
+        },
+        {
+          "date": "12.23",
+          "rank": 368
+        },
+        {
+          "date": "12.26",
+          "rank": 364
+        }
+      ]
+    },
+    {
+      "symbol": "HAL",
+      "name": "Halliburton",
+      "current_rank": 377,
+      "rank_change_total": 6,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 383
+        },
+        {
+          "date": "12.23",
+          "rank": 380
+        },
+        {
+          "date": "12.26",
+          "rank": 377
+        }
+      ]
+    },
+    {
+      "symbol": "MKL",
+      "name": "Markel Group",
+      "current_rank": 398,
+      "rank_change_total": 6,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 404
+        },
+        {
+          "date": "12.23",
+          "rank": 400
+        },
+        {
+          "date": "12.26",
+          "rank": 398
+        }
+      ]
+    },
+    {
+      "symbol": "GIS",
+      "name": "General Mills",
+      "current_rank": 492,
+      "rank_change_total": 6,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 498
+        },
+        {
+          "date": "12.23",
+          "rank": 497
+        },
+        {
+          "date": "12.26",
+          "rank": 492
+        }
+      ]
+    },
+    {
+      "symbol": "ORLY",
+      "name": "O'Reilly Automotive",
+      "current_rank": 171,
+      "rank_change_total": 5,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 176
+        },
+        {
+          "date": "12.23",
+          "rank": 173
+        },
+        {
+          "date": "12.26",
+          "rank": 171
+        }
+      ]
+    },
+    {
+      "symbol": "SLB",
+      "name": "SLB (Schlumberger)",
+      "current_rank": 179,
+      "rank_change_total": 5,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 184
+        },
+        {
+          "date": "12.23",
+          "rank": 180
+        },
+        {
+          "date": "12.26",
+          "rank": 179
         }
       ]
     },
     {
       "symbol": "MET",
       "name": "MetLife",
-      "current_rank": 209,
-      "rank_change_total": 3,
+      "current_rank": 206,
+      "rank_change_total": 5,
       "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 212
-        },
         {
           "date": "12.20",
           "rank": 211
@@ -4882,39 +4318,279 @@
         {
           "date": "12.23",
           "rank": 209
+        },
+        {
+          "date": "12.26",
+          "rank": 206
         }
       ]
     },
     {
-      "symbol": "ARES",
-      "name": "Ares Management",
-      "current_rank": 265,
-      "rank_change_total": 3,
+      "symbol": "BIIB",
+      "name": "Biogen",
+      "current_rank": 257,
+      "rank_change_total": 5,
       "rank_history": [
         {
-          "date": "12.17",
-          "rank": 268
-        },
-        {
           "date": "12.20",
-          "rank": 266
+          "rank": 262
         },
         {
           "date": "12.23",
-          "rank": 265
+          "rank": 261
+        },
+        {
+          "date": "12.26",
+          "rank": 257
+        }
+      ]
+    },
+    {
+      "symbol": "SKYD",
+      "name": "Skydance",
+      "current_rank": 263,
+      "rank_change_total": 5,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 268
+        },
+        {
+          "date": "12.23",
+          "rank": 264
+        },
+        {
+          "date": "12.26",
+          "rank": 263
+        }
+      ]
+    },
+    {
+      "symbol": "OKTA",
+      "name": "Okta",
+      "current_rank": 275,
+      "rank_change_total": 5,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 280
+        },
+        {
+          "date": "12.23",
+          "rank": 277
+        },
+        {
+          "date": "12.26",
+          "rank": 275
+        }
+      ]
+    },
+    {
+      "symbol": "GPN",
+      "name": "Global Payments",
+      "current_rank": 389,
+      "rank_change_total": 5,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 394
+        },
+        {
+          "date": "12.23",
+          "rank": 391
+        },
+        {
+          "date": "12.26",
+          "rank": 389
+        }
+      ]
+    },
+    {
+      "symbol": "CAT",
+      "name": "Caterpillar",
+      "current_rank": 40,
+      "rank_change_total": 4,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 44
+        },
+        {
+          "date": "12.23",
+          "rank": 42
+        },
+        {
+          "date": "12.26",
+          "rank": 40
+        }
+      ]
+    },
+    {
+      "symbol": "HWM",
+      "name": "Howmet Aerospace",
+      "current_rank": 123,
+      "rank_change_total": 4,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 127
+        },
+        {
+          "date": "12.23",
+          "rank": 125
+        },
+        {
+          "date": "12.26",
+          "rank": 123
+        }
+      ]
+    },
+    {
+      "symbol": "CSX",
+      "name": "CSX Corporation",
+      "current_rank": 135,
+      "rank_change_total": 4,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 139
+        },
+        {
+          "date": "12.23",
+          "rank": 136
+        },
+        {
+          "date": "12.26",
+          "rank": 135
+        }
+      ]
+    },
+    {
+      "symbol": "SHW",
+      "name": "Sherwin-Williams",
+      "current_rank": 143,
+      "rank_change_total": 4,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 147
+        },
+        {
+          "date": "12.23",
+          "rank": 145
+        },
+        {
+          "date": "12.26",
+          "rank": 143
+        }
+      ]
+    },
+    {
+      "symbol": "FDX",
+      "name": "FedEx",
+      "current_rank": 170,
+      "rank_change_total": 4,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 174
+        },
+        {
+          "date": "12.23",
+          "rank": 171
+        },
+        {
+          "date": "12.26",
+          "rank": 170
+        }
+      ]
+    },
+    {
+      "symbol": "HOOD",
+      "name": "Robinhood",
+      "current_rank": 181,
+      "rank_change_total": 4,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 185
+        },
+        {
+          "date": "12.23",
+          "rank": 183
+        },
+        {
+          "date": "12.26",
+          "rank": 181
+        }
+      ]
+    },
+    {
+      "symbol": "BSX",
+      "name": "Boston Scientific",
+      "current_rank": 184,
+      "rank_change_total": 4,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 188
+        },
+        {
+          "date": "12.23",
+          "rank": 185
+        },
+        {
+          "date": "12.26",
+          "rank": 184
+        }
+      ]
+    },
+    {
+      "symbol": "CARR",
+      "name": "Carrier Global",
+      "current_rank": 272,
+      "rank_change_total": 4,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 276
+        },
+        {
+          "date": "12.23",
+          "rank": 273
+        },
+        {
+          "date": "12.26",
+          "rank": 272
+        }
+      ]
+    },
+    {
+      "symbol": "VMC",
+      "name": "Vulcan Materials",
+      "current_rank": 295,
+      "rank_change_total": 4,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 299
+        },
+        {
+          "date": "12.23",
+          "rank": 297
+        },
+        {
+          "date": "12.26",
+          "rank": 295
         }
       ]
     },
     {
       "symbol": "ODFL",
       "name": "Old Dominion Freight Line",
-      "current_rank": 302,
-      "rank_change_total": 3,
+      "current_rank": 300,
+      "rank_change_total": 4,
       "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 305
-        },
         {
           "date": "12.20",
           "rank": 304
@@ -4922,19 +4598,319 @@
         {
           "date": "12.23",
           "rank": 302
+        },
+        {
+          "date": "12.26",
+          "rank": 300
+        }
+      ]
+    },
+    {
+      "symbol": "HSY",
+      "name": "The Hershey Company",
+      "current_rank": 304,
+      "rank_change_total": 4,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 308
+        },
+        {
+          "date": "12.23",
+          "rank": 305
+        },
+        {
+          "date": "12.26",
+          "rank": 304
+        }
+      ]
+    },
+    {
+      "symbol": "VRSK",
+      "name": "Verisk Analytics",
+      "current_rank": 355,
+      "rank_change_total": 4,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 359
+        },
+        {
+          "date": "12.23",
+          "rank": 357
+        },
+        {
+          "date": "12.26",
+          "rank": 355
+        }
+      ]
+    },
+    {
+      "symbol": "CMS",
+      "name": "CMS Energy",
+      "current_rank": 410,
+      "rank_change_total": 4,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 414
+        },
+        {
+          "date": "12.23",
+          "rank": 411
+        },
+        {
+          "date": "12.26",
+          "rank": 410
+        }
+      ]
+    },
+    {
+      "symbol": "NI",
+      "name": "NiSource",
+      "current_rank": 424,
+      "rank_change_total": 4,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 428
+        },
+        {
+          "date": "12.23",
+          "rank": 426
+        },
+        {
+          "date": "12.26",
+          "rank": 424
+        }
+      ]
+    },
+    {
+      "symbol": "PKG",
+      "name": "Packaging Corporation of America",
+      "current_rank": 428,
+      "rank_change_total": 4,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 432
+        },
+        {
+          "date": "12.23",
+          "rank": 431
+        },
+        {
+          "date": "12.26",
+          "rank": 428
+        }
+      ]
+    },
+    {
+      "symbol": "ZBH",
+      "name": "Zimmer Biomet",
+      "current_rank": 435,
+      "rank_change_total": 4,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 439
+        },
+        {
+          "date": "12.23",
+          "rank": 438
+        },
+        {
+          "date": "12.26",
+          "rank": 435
+        }
+      ]
+    },
+    {
+      "symbol": "WFC",
+      "name": "Wells Fargo",
+      "current_rank": 47,
+      "rank_change_total": 3,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 50
+        },
+        {
+          "date": "12.23",
+          "rank": 48
+        },
+        {
+          "date": "12.26",
+          "rank": 47
+        }
+      ]
+    },
+    {
+      "symbol": "WELL",
+      "name": "Welltower",
+      "current_rank": 58,
+      "rank_change_total": 3,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 61
+        },
+        {
+          "date": "12.23",
+          "rank": 59
+        },
+        {
+          "date": "12.26",
+          "rank": 58
+        }
+      ]
+    },
+    {
+      "symbol": "TMUS",
+      "name": "T-Mobile US",
+      "current_rank": 63,
+      "rank_change_total": 3,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 66
+        },
+        {
+          "date": "12.23",
+          "rank": 64
+        },
+        {
+          "date": "12.26",
+          "rank": 63
+        }
+      ]
+    },
+    {
+      "symbol": "ITW",
+      "name": "Illinois Tool Works",
+      "current_rank": 155,
+      "rank_change_total": 3,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 158
+        },
+        {
+          "date": "12.23",
+          "rank": 156
+        },
+        {
+          "date": "12.26",
+          "rank": 155
+        }
+      ]
+    },
+    {
+      "symbol": "HON",
+      "name": "Honeywell",
+      "current_rank": 167,
+      "rank_change_total": 3,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 170
+        },
+        {
+          "date": "12.23",
+          "rank": 169
+        },
+        {
+          "date": "12.26",
+          "rank": 167
+        }
+      ]
+    },
+    {
+      "symbol": "AJG",
+      "name": "Arthur J. Gallagher & Co.",
+      "current_rank": 168,
+      "rank_change_total": 3,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 171
+        },
+        {
+          "date": "12.23",
+          "rank": 170
+        },
+        {
+          "date": "12.26",
+          "rank": 168
+        }
+      ]
+    },
+    {
+      "symbol": "NUE",
+      "name": "Nucor",
+      "current_rank": 198,
+      "rank_change_total": 3,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 201
+        },
+        {
+          "date": "12.23",
+          "rank": 200
+        },
+        {
+          "date": "12.26",
+          "rank": 198
+        }
+      ]
+    },
+    {
+      "symbol": "AZO",
+      "name": "AutoZone",
+      "current_rank": 240,
+      "rank_change_total": 3,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 243
+        },
+        {
+          "date": "12.23",
+          "rank": 242
+        },
+        {
+          "date": "12.26",
+          "rank": 240
+        }
+      ]
+    },
+    {
+      "symbol": "PEG",
+      "name": "PSEG",
+      "current_rank": 293,
+      "rank_change_total": 3,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 296
+        },
+        {
+          "date": "12.23",
+          "rank": 294
+        },
+        {
+          "date": "12.26",
+          "rank": 293
         }
       ]
     },
     {
       "symbol": "NRG",
       "name": "NRG Energy",
-      "current_rank": 401,
+      "current_rank": 400,
       "rank_change_total": 3,
       "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 404
-        },
         {
           "date": "12.20",
           "rank": 403
@@ -4942,39 +4918,39 @@
         {
           "date": "12.23",
           "rank": 401
+        },
+        {
+          "date": "12.26",
+          "rank": 400
         }
       ]
     },
     {
-      "symbol": "ITT",
-      "name": "ITT",
-      "current_rank": 429,
+      "symbol": "TPG",
+      "name": "TPG Inc.",
+      "current_rank": 464,
       "rank_change_total": 3,
       "rank_history": [
         {
-          "date": "12.17",
-          "rank": 432
-        },
-        {
           "date": "12.20",
-          "rank": 430
+          "rank": 467
         },
         {
           "date": "12.23",
-          "rank": 429
+          "rank": 465
+        },
+        {
+          "date": "12.26",
+          "rank": 464
         }
       ]
     },
     {
       "symbol": "PANW",
       "name": "Palo Alto Networks",
-      "current_rank": 26,
+      "current_rank": 25,
       "rank_change_total": 2,
       "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 28
-        },
         {
           "date": "12.20",
           "rank": 27
@@ -4982,59 +4958,179 @@
         {
           "date": "12.23",
           "rank": 26
+        },
+        {
+          "date": "12.26",
+          "rank": 25
         }
       ]
     },
     {
-      "symbol": "BMY",
-      "name": "Bristol-Myers Squibb",
-      "current_rank": 100,
+      "symbol": "GILD",
+      "name": "Gilead Sciences",
+      "current_rank": 56,
       "rank_change_total": 2,
       "rank_history": [
         {
-          "date": "12.17",
-          "rank": 102
-        },
-        {
           "date": "12.20",
-          "rank": 101
+          "rank": 58
         },
         {
           "date": "12.23",
-          "rank": 100
+          "rank": 57
+        },
+        {
+          "date": "12.26",
+          "rank": 56
         }
       ]
     },
     {
-      "symbol": "AME",
-      "name": "Ametek",
-      "current_rank": 213,
+      "symbol": "BLK",
+      "name": "BlackRock",
+      "current_rank": 66,
       "rank_change_total": 2,
       "rank_history": [
         {
-          "date": "12.17",
-          "rank": 215
-        },
-        {
           "date": "12.20",
-          "rank": 214
+          "rank": 68
         },
         {
           "date": "12.23",
-          "rank": 213
+          "rank": 67
+        },
+        {
+          "date": "12.26",
+          "rank": 66
+        }
+      ]
+    },
+    {
+      "symbol": "FTNT",
+      "name": "Fortinet",
+      "current_rank": 79,
+      "rank_change_total": 2,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 81
+        },
+        {
+          "date": "12.23",
+          "rank": 80
+        },
+        {
+          "date": "12.26",
+          "rank": 79
+        }
+      ]
+    },
+    {
+      "symbol": "NET",
+      "name": "Cloudflare",
+      "current_rank": 83,
+      "rank_change_total": 2,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 85
+        },
+        {
+          "date": "12.23",
+          "rank": 84
+        },
+        {
+          "date": "12.26",
+          "rank": 83
+        }
+      ]
+    },
+    {
+      "symbol": "ICE",
+      "name": "Intercontinental Exchange",
+      "current_rank": 117,
+      "rank_change_total": 2,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 119
+        },
+        {
+          "date": "12.23",
+          "rank": 118
+        },
+        {
+          "date": "12.26",
+          "rank": 117
+        }
+      ]
+    },
+    {
+      "symbol": "AMT",
+      "name": "American Tower",
+      "current_rank": 131,
+      "rank_change_total": 2,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 133
+        },
+        {
+          "date": "12.23",
+          "rank": 132
+        },
+        {
+          "date": "12.26",
+          "rank": 131
+        }
+      ]
+    },
+    {
+      "symbol": "WMB",
+      "name": "Williams Companies",
+      "current_rank": 133,
+      "rank_change_total": 2,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 135
+        },
+        {
+          "date": "12.23",
+          "rank": 134
+        },
+        {
+          "date": "12.26",
+          "rank": 133
+        }
+      ]
+    },
+    {
+      "symbol": "USB",
+      "name": "U.S. Bancorp",
+      "current_rank": 146,
+      "rank_change_total": 2,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 148
+        },
+        {
+          "date": "12.23",
+          "rank": 147
+        },
+        {
+          "date": "12.26",
+          "rank": 146
         }
       ]
     },
     {
       "symbol": "PYPL",
       "name": "PayPal",
-      "current_rank": 246,
+      "current_rank": 245,
       "rank_change_total": 2,
       "rank_history": [
-        {
-          "date": "12.17",
-          "rank": 248
-        },
         {
           "date": "12.20",
           "rank": 247
@@ -5042,6 +5138,50 @@
         {
           "date": "12.23",
           "rank": 246
+        },
+        {
+          "date": "12.26",
+          "rank": 245
+        }
+      ]
+    },
+    {
+      "symbol": "ARES",
+      "name": "Ares Management",
+      "current_rank": 264,
+      "rank_change_total": 2,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 266
+        },
+        {
+          "date": "12.23",
+          "rank": 265
+        },
+        {
+          "date": "12.26",
+          "rank": 264
+        }
+      ]
+    },
+    {
+      "symbol": "PCG",
+      "name": "PG&amp;E Corporation",
+      "current_rank": 314,
+      "rank_change_total": 2,
+      "rank_history": [
+        {
+          "date": "12.20",
+          "rank": 316
+        },
+        {
+          "date": "12.23",
+          "rank": 315
+        },
+        {
+          "date": "12.26",
+          "rank": 314
         }
       ]
     }
@@ -5111,6 +5251,7 @@
     "12.14",
     "12.17",
     "12.20",
-    "12.23"
+    "12.23",
+    "12.26"
   ]
 }
